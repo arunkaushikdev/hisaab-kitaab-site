@@ -96,6 +96,10 @@ window.HK_ISSUES = {
           t: { en: 'App closed when opening a khata (pre-release build)', hi: 'खाता खोलते ही ऐप बंद हो जाता था (प्री-रिलीज़ बिल्ड)' },
           before: { en: 'In our pre-release test build, tapping any khata closed the app. It came from the new Remind button reading a person before the page had loaded. It never reached the version on Google Play.', hi: 'हमारे प्री-रिलीज़ टेस्ट बिल्ड में किसी भी खाते पर टैप करते ही ऐप बंद हो जाता था। वजह नया याद दिलाएँ बटन था, जो पेज लोड होने से पहले व्यक्ति की जानकारी पढ़ रहा था। यह Google Play वाले वर्ज़न तक कभी नहीं पहुँचा।' },
           now: { en: 'The Remind sheet now waits until the person has loaded, so every khata opens normally.', hi: 'अब याद दिलाएँ शीट व्यक्ति की जानकारी लोड होने तक रुकती है, इसलिए हर खाता सामान्य रूप से खुलता है।' } }
+        ,{ id: 'g21', tag: 'fixed', area: 'Khata',
+          t: { en: 'Opening balance sat in the middle of the entries', hi: 'ओपनिंग बैलेंस एंट्री के बीच में दिखता था' },
+          before: { en: 'On a person\'s page the opening balance was sorted by the day it was typed in, so it showed up in the middle. The balance sheet already had it first.', hi: 'व्यक्ति के पेज पर ओपनिंग बैलेंस उस दिन के हिसाब से लगता था जब उसे लिखा गया, इसलिए बीच में दिखता था। बैलेंस शीट में वह पहले से सबसे पहले था।' },
+          now: { en: 'It is now always the first entry of the khata: last in the newest-first list, dated like the earliest entry, the same as on the balance sheet.', hi: 'अब वह हमेशा खाते की पहली एंट्री है: नए-से-पुराने की सूची में सबसे नीचे, सबसे पुरानी एंट्री की तारीख़ के साथ, बैलेंस शीट जैसा।' } }
       ]
     },
     {
