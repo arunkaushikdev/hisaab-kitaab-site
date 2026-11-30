@@ -88,6 +88,10 @@ window.HK_ISSUES = {
           t: { en: 'App lock', hi: 'ऐप लॉक' },
           before: { en: 'Anyone who picked up your unlocked phone could open your khata.', hi: 'आपका अनलॉक फ़ोन जिसके हाथ लगे, वह आपका खाता खोल सकता था।' },
           now: { en: 'Turn on a 4-digit PIN in More, with fingerprint unlock if your phone has it. The app locks again after a minute away. The PIN is stored only as a scrambled hash and cannot be recovered, so keep a backup.', hi: 'More में 4 अंकों का PIN चालू करें, फ़ोन में हो तो फ़िंगरप्रिंट से भी खुलेगा। एक मिनट बाहर रहने पर ऐप फिर लॉक हो जाता है। PIN सिर्फ़ उलझे हुए हैश के रूप में रखा जाता है और वापस नहीं मिल सकता, इसलिए बैकअप रखें।' } }
+        ,{ id: 'g19', tag: 'improved', area: 'More',
+          t: { en: 'Call it Khata, Account or Ledger', hi: 'इसे खाता, अकाउंट या लेजर कहें' },
+          before: { en: 'You could pick only Khata or Ledger for the name of a person\'s page.', hi: 'किसी व्यक्ति के पेज के नाम के लिए सिर्फ़ खाता या लेजर चुन सकते थे।' },
+          now: { en: 'A third choice, Account, joins Khata and Ledger. Pick it in More and every screen, message and statement uses your word.', hi: 'खाता और लेजर के साथ अब तीसरा विकल्प अकाउंट भी है। More में चुनें और हर स्क्रीन, संदेश और स्टेटमेंट में आपका शब्द दिखेगा।' } }
       ]
     },
     {
