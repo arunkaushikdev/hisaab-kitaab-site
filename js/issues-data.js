@@ -92,6 +92,10 @@ window.HK_ISSUES = {
           t: { en: 'Call it Khata, Account or Ledger', hi: 'इसे खाता, अकाउंट या लेजर कहें' },
           before: { en: 'You could pick only Khata or Ledger for the name of a person\'s page.', hi: 'किसी व्यक्ति के पेज के नाम के लिए सिर्फ़ खाता या लेजर चुन सकते थे।' },
           now: { en: 'A third choice, Account, joins Khata and Ledger. Pick it in More and every screen, message and statement uses your word.', hi: 'खाता और लेजर के साथ अब तीसरा विकल्प अकाउंट भी है। More में चुनें और हर स्क्रीन, संदेश और स्टेटमेंट में आपका शब्द दिखेगा।' } }
+        ,{ id: 'g20', tag: 'fixed', area: 'Khata',
+          t: { en: 'App closed when opening a khata (pre-release build)', hi: 'खाता खोलते ही ऐप बंद हो जाता था (प्री-रिलीज़ बिल्ड)' },
+          before: { en: 'In our pre-release test build, tapping any khata closed the app. It came from the new Remind button reading a person before the page had loaded. It never reached the version on Google Play.', hi: 'हमारे प्री-रिलीज़ टेस्ट बिल्ड में किसी भी खाते पर टैप करते ही ऐप बंद हो जाता था। वजह नया याद दिलाएँ बटन था, जो पेज लोड होने से पहले व्यक्ति की जानकारी पढ़ रहा था। यह Google Play वाले वर्ज़न तक कभी नहीं पहुँचा।' },
+          now: { en: 'The Remind sheet now waits until the person has loaded, so every khata opens normally.', hi: 'अब याद दिलाएँ शीट व्यक्ति की जानकारी लोड होने तक रुकती है, इसलिए हर खाता सामान्य रूप से खुलता है।' } }
       ]
     },
     {
