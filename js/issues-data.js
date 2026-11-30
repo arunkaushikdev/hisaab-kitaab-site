@@ -2,18 +2,18 @@
    Every text has en + hi. No dates are promised for upcoming items. */
 window.HK_ISSUES = {
   version: '1.0.1',
-  updated: '23 Nov 2026',
+  updated: '30 Nov 2026',
 
   /* Fixed and improved. tag: fixed | improved | hardened */
   releases: [
     {
       v: '1.0.2',
       next: true,
-      status: { en: 'Next update', hi: 'अगला अपडेट' },
+      status: { en: 'Release 1 · next update', hi: 'रिलीज़ 1 · अगला अपडेट' },
       date: { en: 'Coming soon', hi: 'जल्द आ रहा है' },
       note: {
-        en: 'Version 1.0.2. Reported by our testers and already fixed in the code, plus a few new things. Reaches you with the next update.',
-        hi: 'वर्ज़न 1.0.2। हमारे टेस्टरों ने बताया और कोड में ठीक हो चुका है, साथ में कुछ नई चीज़ें भी। अगले अपडेट के साथ आप तक पहुँचेगा।'
+        en: 'Release 1 is version 1.0.2, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
+        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.2, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
       },
       items: [
         { id: 'g1', tag: 'fixed', area: 'Khata',
@@ -72,6 +72,22 @@ window.HK_ISSUES = {
           t: { en: 'Dull empty states and unclear buttons', hi: 'फीके खाली पेज और अस्पष्ट बटन' },
           before: { en: 'An empty person page looked dead, the search box did not say what it could do, and the download button did not say what it downloaded.', hi: 'खाली पेज बेजान लगता था, सर्च बॉक्स बताता नहीं था कि क्या खोज सकते हैं, और डाउनलोड बटन बताता नहीं था कि क्या डाउनलोड होगा।' },
           now: { en: 'A gently animated empty page, a search box that cycles through hints, and a labelled Balance sheet button.', hi: 'हल्का एनिमेटेड खाली पेज, हिंट बदलता सर्च बॉक्स, और नाम वाला बैलेंस शीट बटन।' } }
+        ,{ id: 'g15', tag: 'improved', area: 'Entries',
+          t: { en: 'Undo after a delete', hi: 'डिलीट के बाद अनडू' },
+          before: { en: 'Deleting an entry, a person or a bill by mistake could not be taken back.', hi: 'ग़लती से एंट्री, व्यक्ति या बिल डिलीट हो जाए तो वापस नहीं आता था।' },
+          now: { en: 'A toast with Undo appears for five seconds after every delete. Tap it and exactly what you removed comes back.', hi: 'हर डिलीट के बाद पाँच सेकंड के लिए अनडू वाला संदेश दिखता है। उसे दबाते ही जो हटाया था, ठीक वही वापस आ जाता है।' } }
+        ,{ id: 'g16', tag: 'improved', area: 'Backup',
+          t: { en: 'A nudge to back up', hi: 'बैकअप लेने की याद' },
+          before: { en: 'Your data lives only on your phone, but nothing reminded you to save a copy, and More did not say when you last did.', hi: 'डेटा सिर्फ़ फ़ोन में रहता है, पर कॉपी रखने की कोई याद नहीं थी और More में यह भी नहीं दिखता था कि आख़िरी बैकअप कब हुआ।' },
+          now: { en: 'Home asks for a backup when there has been none for a week (or three days after you start). One tap shares the file, and More shows the date of your last backup.', hi: 'एक हफ़्ते तक बैकअप न हो (या शुरू करने के तीन दिन बाद तक) तो होम पर याद आती है। एक टैप से फ़ाइल शेयर होती है, और More में आख़िरी बैकअप की तारीख़ दिखती है।' } }
+        ,{ id: 'g17', tag: 'improved', area: 'Khata',
+          t: { en: 'Remind the person who owes you', hi: 'उधार लौटाने वाले को याद दिलाएँ' },
+          before: { en: 'To ask for your money you had to leave the app and type a message yourself.', hi: 'पैसे माँगने के लिए ऐप छोड़कर ख़ुद संदेश लिखना पड़ता था।' },
+          now: { en: 'On a person who owes you, tap Remind. A ready message goes through WhatsApp, SMS or any app you pick, or you can call. The app still needs no internet permission.', hi: 'जिसे आपका पैसा देना है उसके पेज पर याद दिलाएँ दबाएँ। तैयार संदेश WhatsApp, SMS या आपके चुने किसी भी ऐप से जाता है, या सीधे कॉल करें। ऐप को अब भी इंटरनेट अनुमति नहीं चाहिए।' } }
+        ,{ id: 'g18', tag: 'improved', area: 'More',
+          t: { en: 'App lock', hi: 'ऐप लॉक' },
+          before: { en: 'Anyone who picked up your unlocked phone could open your khata.', hi: 'आपका अनलॉक फ़ोन जिसके हाथ लगे, वह आपका खाता खोल सकता था।' },
+          now: { en: 'Turn on a 4-digit PIN in More, with fingerprint unlock if your phone has it. The app locks again after a minute away. The PIN is stored only as a scrambled hash and cannot be recovered, so keep a backup.', hi: 'More में 4 अंकों का PIN चालू करें, फ़ोन में हो तो फ़िंगरप्रिंट से भी खुलेगा। एक मिनट बाहर रहने पर ऐप फिर लॉक हो जाता है। PIN सिर्फ़ उलझे हुए हैश के रूप में रखा जाता है और वापस नहीं मिल सकता, इसलिए बैकअप रखें।' } }
       ]
     },
     {
@@ -166,23 +182,44 @@ window.HK_ISSUES = {
 
   /* Roadmap. lane: next | planned | exploring. No dates promised. */
   upcoming: [
-    { id: 'u1', lane: 'next', icon: 'undo', area: 'Entries',
-      t: { en: 'Undo for deletes', hi: 'डिलीट के लिए अनडू' },
-      d: { en: 'A quick Undo after deleting an entry or a person.', hi: 'एंट्री या व्यक्ति डिलीट करने के बाद झट से अनडू।' } },
-    { id: 'u2', lane: 'next', icon: 'clock', area: 'Reminders',
+    { id: 'u1', lane: 'next', icon: 'cal', area: 'Khata',
+      t: { en: 'Due dates on entries', hi: 'एंट्री पर लौटाने की तारीख़' },
+      d: { en: 'Set a date for when an udhaar should come back, and see who is due this week.', hi: 'तय करें कि उधार कब लौटना है, और देखें इस हफ़्ते किसका बकाया है।' } },
+    { id: 'u2', lane: 'next', icon: 'search', area: 'Entries',
+      t: { en: 'Bill and receipt photos', hi: 'बिल और रसीद की फ़ोटो' },
+      d: { en: 'Attach a photo to an entry. It stays on your phone like everything else.', hi: 'एंट्री के साथ फ़ोटो जोड़ें। वह बाकी सब की तरह आपके फ़ोन में ही रहती है।' } },
+    { id: 'u3', lane: 'next', icon: 'arrow', area: 'Export',
+      t: { en: 'CSV and Excel export', hi: 'CSV और Excel एक्सपोर्ट' },
+      d: { en: 'Take your data out in a sheet you can open anywhere.', hi: 'अपना डेटा ऐसी शीट में निकालें जो कहीं भी खुल सके।' } },
+    { id: 'u4', lane: 'next', icon: 'bulb', area: 'Khata',
+      t: { en: 'Interest (byaj) on personal lending', hi: 'निजी उधार पर ब्याज' },
+      d: { en: 'Optional interest on money you lend, worked out for you.', hi: 'जो पैसा आपने उधार दिया उस पर वैकल्पिक ब्याज, अपने-आप गिना हुआ।' } },
+    { id: 'u5', lane: 'planned', icon: 'check', area: 'Khata',
+      t: { en: 'More than one khata book', hi: 'एक से ज़्यादा खाता बही' },
+      d: { en: 'Keep home and shop separate, each with its own people and totals.', hi: 'घर और दुकान अलग रखें, हर एक के अपने लोग और टोटल।' } },
+    { id: 'u6', lane: 'planned', icon: 'rocket', area: 'Home',
+      t: { en: 'Khata summary on Home', hi: 'होम पर खाते का सार' },
+      d: { en: 'Total you will get, total you will give, and the biggest balances at a glance.', hi: 'कुल कितना मिलना है, कितना देना है, और सबसे बड़े बकाए एक नज़र में।' } },
+    { id: 'u7', lane: 'planned', icon: 'type', area: 'Look',
+      t: { en: 'More languages', hi: 'और भाषाएँ' },
+      d: { en: 'Marathi, Gujarati, Punjabi and other Indian languages after Hindi and English.', hi: 'हिंदी और अंग्रेज़ी के बाद मराठी, गुजराती, पंजाबी और बाकी भारतीय भाषाएँ।' } },
+    { id: 'u8', lane: 'planned', icon: 'clock', area: 'Reminders',
       t: { en: 'Choose the reminder time', hi: 'रिमाइंडर का समय चुनें' },
       d: { en: 'Pick the hour your bill reminders arrive.', hi: 'तय करें कि बिल रिमाइंडर किस घंटे आए।' } },
-    { id: 'u3', lane: 'next', icon: 'moon', area: 'Look',
+    { id: 'u9', lane: 'planned', icon: 'moon', area: 'Look',
       t: { en: 'Dark mode', hi: 'डार्क मोड' },
       d: { en: 'A dark theme that is easy on the eyes at night.', hi: 'रात में आँखों को आराम देने वाली डार्क थीम।' } },
-    { id: 'u4', lane: 'planned', icon: 'cal', area: 'Home',
+    { id: 'u10', lane: 'planned', icon: 'cal', area: 'Home',
       t: { en: 'See all for the chosen range', hi: 'चुनी हुई अवधि की पूरी सूची' },
       d: { en: 'From Home, open every entry in the date range you picked.', hi: 'होम से, चुनी गई तारीख़ों की सारी एंट्री एक साथ खोलें।' } },
-    { id: 'u5', lane: 'planned', icon: 'type', area: 'Look',
-      t: { en: 'A custom typeface', hi: 'अपना ख़ास फ़ॉन्ट' },
-      d: { en: 'A font made to read well in both Hindi and English.', hi: 'हिंदी और अंग्रेज़ी दोनों में अच्छा पढ़ा जाने वाला फ़ॉन्ट।' } },
-    { id: 'u6', lane: 'exploring', icon: 'desk', area: 'Sync',
+    { id: 'u11', lane: 'exploring', icon: 'desk', area: 'Sync',
       t: { en: 'Desktop version with opt-in sync', hi: 'डेस्कटॉप वर्शन, अपनी मर्ज़ी से सिंक' },
-      d: { en: 'Only if you choose to turn it on. Local-first stays the default.', hi: 'सिर्फ़ तब, जब आप चालू करें। डेटा फ़ोन में रखना ही डिफ़ॉल्ट रहेगा।' } }
+      d: { en: 'Only if you choose to turn it on. Local-first stays the default.', hi: 'सिर्फ़ तब, जब आप चालू करें। डेटा फ़ोन में रखना ही डिफ़ॉल्ट रहेगा।' } },
+    { id: 'u12', lane: 'exploring', icon: 'mail', area: 'Khata',
+      t: { en: 'UPI payment request', hi: 'UPI से पैसे माँगना' },
+      d: { en: 'Send a pay link with the reminder, if it can be done without adding an internet permission.', hi: 'याद दिलाने के साथ पे लिंक भेजना, अगर इंटरनेट अनुमति जोड़े बिना हो सके।' } },
+    { id: 'u13', lane: 'exploring', icon: 'shield', area: 'Scope',
+      t: { en: 'Not planned: GST billing, inventory, staff', hi: 'योजना में नहीं: GST बिलिंग, स्टॉक, स्टाफ़' },
+      d: { en: 'Hisaab Kitaab stays a simple, private khata. Apps like Vyapar already do billing well.', hi: 'हिसाब किताब एक सरल, निजी खाता ही रहेगा। बिलिंग के लिए Vyapar जैसे ऐप पहले से अच्छे हैं।' } }
   ]
 };

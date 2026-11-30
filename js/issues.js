@@ -22,11 +22,11 @@
       h_fixed: 'Fixed and improved', d_fixed: 'Every fix and polish, live now or on its way in the next update.',
       h_hot: 'Hotfixes', d_hot: 'Urgent fixes we ship outside the normal update cycle.',
       h_known: 'Known issues', d_known: 'Things we know are rough, with a way around them where there is one.',
-      h_up: 'Upcoming', d_up: 'Where the app is heading. No dates are promised, the order can change.',
+      h_up: 'Upcoming', d_up: 'What comes after Release 1. No dates are promised, the order can change.',
       tag_fixed: 'Fixed', tag_improved: 'Improved', tag_hardened: 'Hardened',
       before: 'Before', now: 'Now', work: 'Workaround',
       st_planned: 'Fix planned', st_monitoring: 'Monitoring', st_investigating: 'Investigating', st_bydesign: 'By design',
-      lane_next: 'Next up', lane_planned: 'Planned', lane_exploring: 'Exploring',
+      lane_next: 'Right after Release 1', lane_planned: 'Planned', lane_exploring: 'Exploring',
       rel_status: 'Live in', items: 'changes',
       hot_t: 'No hotfixes so far', hot_d: 'The first tester build is the current build, and nothing urgent has had to be patched yet. If that changes, it appears here the same day.',
       hs1: 'You report', hs1d: 'Email us what happened.', hs2: 'We reproduce', hs2d: 'We try it on a real phone.', hs3: 'We fix', hs3d: 'A small, focused patch.', hs4: 'We list it', hs4d: 'It shows here with the version.',
@@ -49,11 +49,11 @@
       h_fixed: 'ठीक और बेहतर हुआ', d_fixed: 'हर फ़िक्स और सुधार, जो ऐप में आ चुका है या अगले अपडेट में आ रहा है।',
       h_hot: 'हॉटफ़िक्स', d_hot: 'ज़रूरी फ़िक्स जो हम सामान्य अपडेट का इंतज़ार किए बिना जारी करते हैं।',
       h_known: 'ज्ञात समस्याएँ', d_known: 'जो हमें पता है कि अभी कच्चा है, और जहाँ तरीक़ा है वहाँ उसका उपाय भी।',
-      h_up: 'आने वाला', d_up: 'ऐप किस तरफ़ जा रहा है। तारीख़ का वादा नहीं है, क्रम बदल सकता है।',
+      h_up: 'आने वाला', d_up: 'रिलीज़ 1 के बाद क्या आ रहा है। तारीख़ का वादा नहीं है, क्रम बदल सकता है।',
       tag_fixed: 'ठीक किया', tag_improved: 'बेहतर किया', tag_hardened: 'मज़बूत किया',
       before: 'पहले', now: 'अब', work: 'उपाय',
       st_planned: 'फ़िक्स तय', st_monitoring: 'निगरानी में', st_investigating: 'जाँच जारी', st_bydesign: 'जानबूझकर',
-      lane_next: 'अगला', lane_planned: 'तय', lane_exploring: 'सोच रहे हैं',
+      lane_next: 'रिलीज़ 1 के तुरंत बाद', lane_planned: 'तय', lane_exploring: 'सोच रहे हैं',
       rel_status: 'लाइव:', items: 'बदलाव',
       hot_t: 'अब तक कोई हॉटफ़िक्स नहीं', hot_d: 'पहला टेस्टर बिल्ड ही मौजूदा बिल्ड है और अब तक कुछ भी जल्दी में ठीक नहीं करना पड़ा। ऐसा हुआ तो वह उसी दिन यहाँ दिखेगा।',
       hs1: 'आप बताएँ', hs1d: 'क्या हुआ, ईमेल करें।', hs2: 'हम दोहराएँ', hs2d: 'असली फ़ोन पर आज़माते हैं।', hs3: 'हम ठीक करें', hs3d: 'छोटा और सीधा पैच।', hs4: 'यहाँ लिखें', hs4d: 'वर्शन के साथ यहाँ दिखेगा।',
@@ -67,7 +67,7 @@
     }
   };
 
-  var AREA_HI = { Khata: 'खाता', Currency: 'करेंसी', Reminders: 'रिमाइंडर', Tips: 'टिप', PDF: 'PDF', Backup: 'बैकअप', Privacy: 'प्राइवेसी', Entries: 'एंट्री', Look: 'रूप', Home: 'होम', Sync: 'सिंक' };
+  var AREA_HI = { Khata: 'खाता', Currency: 'करेंसी', Reminders: 'रिमाइंडर', Tips: 'टिप', PDF: 'PDF', Backup: 'बैकअप', Privacy: 'प्राइवेसी', Entries: 'एंट्री', Look: 'रूप', Home: 'होम', Sync: 'सिंक', More: 'और', Export: 'एक्सपोर्ट', Scope: 'दायरा' };
 
   var lang = 'en';
   try {
