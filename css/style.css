@@ -715,3 +715,16 @@ footer:not(.site-foot) { border-top: 1px solid var(--line); padding: 34px 0 44px
 .iss-chip.soon { background: #fdf0d8; border-color: transparent; color: #b9740b; }
 .iss-chip.soon i { width: 8px; height: 8px; border-radius: 50%; background: var(--saffron); }
 :root[data-theme="dark"] .iss-chip.soon { background: #3a2c12; color: #f2b45a; }
+
+/* Roadmap */
+.road { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.rcol { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 24px; box-shadow: var(--shadow-sm); }
+.rcol h3 { font-size: 20px; margin-bottom: 14px; }
+.rcol ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.rcol li { position: relative; padding-left: 26px; color: var(--sub); font-weight: 600; }
+.rcol li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--green); font-weight: 800; }
+.r-next li::before { content: "→"; color: var(--saffron); }
+.r-no li::before { content: "–"; color: var(--sub); }
+.r-now { border-color: rgba(11, 93, 75, 0.45); }
+.road-btn { margin-top: 20px; display: inline-flex; }
+@media (max-width: 860px) { .road { grid-template-columns: 1fr; } }
