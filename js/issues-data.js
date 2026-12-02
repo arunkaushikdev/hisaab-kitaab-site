@@ -168,6 +168,11 @@ window.HK_ISSUES = {
           t: { en: 'Business address under the heading', hi: 'हेडिंग के नीचे व्यापार का पता' },
           before: { en: 'A sheet showed your shop name but not where the shop is.', hi: 'शीट पर दुकान का नाम दिखता था, पर दुकान कहाँ है यह नहीं।' },
           now: { en: 'Add your shop\'s address in the layout. It prints under the heading, on screen and in the PDF, so people with the same name are easy to tell apart.', hi: 'लेआउट में दुकान का पता जोड़ें। वह हेडिंग के नीचे स्क्रीन और PDF दोनों में छपता है, ताकि एक जैसे नाम वालों में फ़र्क़ करना आसान हो।' } }
+        ,{ id: 'n18', tag: 'improved', area: 'Home',
+          t: { en: 'Opening and closing in the ledger card', hi: 'लेजर कार्ड में ओपनिंग और क्लोज़िंग' },
+          before: { en: 'The ledger card on Home showed only Dr / Cr for the chosen period.', hi: 'होम के लेजर कार्ड में सिर्फ़ चुनी हुई अवधि का Dr / Cr दिखता था।' },
+          now: { en: 'It also shows what was outstanding at the start and at the end of that period, so you can check last month too.', hi: 'अब उस अवधि की शुरुआत और अंत में बकाया कितना था, यह भी दिखता है, इसलिए पिछला महीना भी देख सकते हैं।' }
+        }
       ]
     },
     {
