@@ -128,6 +128,30 @@ window.HK_ISSUES = {
           t: { en: 'Clear permission pop-ups', hi: 'अनुमति के साफ़ पॉप-अप' },
           before: { en: 'Android\'s permission prompt appeared without saying why.', hi: 'Android का अनुमति पॉप-अप बिना वजह बताए आ जाता था।' },
           now: { en: 'Before notifications, contacts or sound permissions, the app explains in your language what it is for and lets you say no.', hi: 'नोटिफ़िकेशन, कॉन्टैक्ट या साउंड की अनुमति से पहले ऐप आपकी भाषा में वजह बताता है और मना करने देता है।' } }
+        ,{ id: 'n8', tag: 'fixed', area: 'Bills',
+          t: { en: 'Deleting a paid bill left its expense behind', hi: 'चुकाया बिल डिलीट करने पर उसका ख़र्च बचा रहता था' },
+          before: { en: 'Mark a bill paid and the expense shows on Home. Delete the bill and the expense stayed, so totals were wrong.', hi: 'बिल चुकाने पर ख़र्च होम में दिखता था। बिल डिलीट करने पर भी ख़र्च रह जाता था, इसलिए टोटल ग़लत रहते थे।' },
+          now: { en: 'Deleting a paid bill now warns you and removes its expense from Home and every total. Undo brings both back.', hi: 'चुकाया हुआ बिल डिलीट करने पर अब चेतावनी आती है और उसका ख़र्च होम व हर टोटल से हट जाता है। Undo दोनों को वापस लाता है।' } }
+        ,{ id: 'n9', tag: 'improved', area: 'Balance sheet',
+          t: { en: 'Edit an entry straight from the balance sheet', hi: 'बैलेंस शीट से ही एंट्री बदलें' },
+          before: { en: 'To fix a wrong amount you had to leave the sheet and find the entry in the khata.', hi: 'ग़लत रक़म ठीक करने के लिए शीट छोड़कर खाते में एंट्री ढूँढनी पड़ती थी।' },
+          now: { en: 'Tap a row. After a clear warning the real entry opens, and when you save, the sheet, the khata balance and every other sheet update.', hi: 'किसी पंक्ति को दबाएँ। साफ़ चेतावनी के बाद असली एंट्री खुलती है, और सेव करने पर शीट, खाते का बैलेंस और बाक़ी हर शीट बदल जाती है।' } }
+        ,{ id: 'n10', tag: 'improved', area: 'Balance sheet',
+          t: { en: 'Adjust a sheet without touching your records', hi: 'रिकॉर्ड छुए बिना शीट एडजस्ट करें' },
+          before: { en: 'A sheet always showed every entry exactly as saved.', hi: 'शीट में हमेशा हर एंट्री वैसी ही दिखती थी जैसी सेव थी।' },
+          now: { en: 'Hide entries, reword details and add a line such as a discount. Only that sheet and its PDF change, and it is marked Adjusted.', hi: 'एंट्री छिपाएँ, विवरण बदलें और छूट जैसी लाइन जोड़ें। सिर्फ़ वही शीट और उसका PDF बदलता है, और उस पर \'एडजस्ट की गई\' लिखा आता है।' } }
+        ,{ id: 'n11', tag: 'improved', area: 'App',
+          t: { en: 'One look for every warning', hi: 'हर चेतावनी का एक जैसा रूप' },
+          before: { en: 'Delete and confirm boxes used Android\'s plain alert, which looked different from the app.', hi: 'डिलीट और कन्फ़र्म बॉक्स Android के सादे अलर्ट थे, जो ऐप से अलग दिखते थे।' },
+          now: { en: 'Every confirmation now uses the app\'s own dialog, with a clear icon, plain words and a highlighted line for what else will change.', hi: 'हर पुष्टि अब ऐप के अपने डायलॉग में आती है, साफ़ आइकन, सरल शब्दों और इस बात की हाइलाइट लाइन के साथ कि और क्या बदलेगा।' } }
+        ,{ id: 'n12', tag: 'improved', area: 'Home',
+          t: { en: 'Month totals that carry forward', hi: 'आगे बढ़ने वाले महीने के टोटल' },
+          before: { en: 'All entries showed only income and spending for the month.', hi: 'सभी एंट्री में सिर्फ़ महीने की आमदनी और ख़र्च दिखता था।' },
+          now: { en: 'It now also shows what came from earlier months, the month\'s net, the closing balance that carries to the next month, and the khata outstanding at month end.', hi: 'अब उसमें पिछले महीनों से आया बैलेंस, महीने का नेट, अगले महीने में जाने वाला अंतिम बैलेंस और महीने के अंत का खाते का बकाया भी दिखता है।' } }
+        ,{ id: 'n13', tag: 'improved', area: 'Everywhere',
+          t: { en: 'Swipe left to edit or delete', hi: 'बाएँ स्वाइप करके बदलें या हटाएँ' },
+          before: { en: 'Editing or deleting meant tapping into the entry, or long-pressing.', hi: 'बदलने या हटाने के लिए एंट्री खोलनी या दबाए रखना पड़ता था।' },
+          now: { en: 'Swipe any khata entry, expense or bill to the left to see Edit and Delete.', hi: 'किसी भी खाता एंट्री, ख़र्च या बिल को बाएँ स्वाइप करें, बदलें और हटाएँ दिखेंगे।' } }
       ]
     },
     {
