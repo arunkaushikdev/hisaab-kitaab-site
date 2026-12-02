@@ -152,6 +152,22 @@ window.HK_ISSUES = {
           t: { en: 'Swipe left to edit or delete', hi: 'बाएँ स्वाइप करके बदलें या हटाएँ' },
           before: { en: 'Editing or deleting meant tapping into the entry, or long-pressing.', hi: 'बदलने या हटाने के लिए एंट्री खोलनी या दबाए रखना पड़ता था।' },
           now: { en: 'Swipe any khata entry, expense or bill to the left to see Edit and Delete.', hi: 'किसी भी खाता एंट्री, ख़र्च या बिल को बाएँ स्वाइप करें, बदलें और हटाएँ दिखेंगे।' } }
+        ,{ id: 'n14', tag: 'improved', area: 'Home',
+          t: { en: 'Home shows the closing balance, with the month\'s opening', hi: 'होम पर अंतिम बैलेंस, महीने की शुरुआत के साथ' },
+          before: { en: 'Home showed only income minus spending for the period.', hi: 'होम में सिर्फ़ उस अवधि की आमदनी − ख़र्च दिखता था।' },
+          now: { en: 'The card now shows the closing balance, what the period started with (carried forward), and income and spent. The ledger strip uses the same Dr / Cr look as the Ledger tab.', hi: 'कार्ड में अब अंतिम बैलेंस, अवधि की शुरुआत का बैलेंस (पिछले से आगे आया), आमदनी और ख़र्च दिखते हैं। ख़ाता पट्टी अब ख़ाता टैब जैसी Dr / Cr शैली में है।' } }
+        ,{ id: 'n15', tag: 'improved', area: 'Entries',
+          t: { en: 'Filter by credit and debit', hi: 'क्रेडिट और डेबिट से छाँटें' },
+          before: { en: 'You could only filter by date.', hi: 'सिर्फ़ तारीख़ से छाँट सकते थे।' },
+          now: { en: 'All entries has All / Income / Spent, and a person\'s page has All / Dr / Cr, alongside the date filter.', hi: 'सभी एंट्री में सभी / आमदनी / ख़र्च, और व्यक्ति के पेज पर सभी / Dr / Cr चिप्स हैं, तारीख़ फ़िल्टर के साथ।' } }
+        ,{ id: 'n16', tag: 'improved', area: 'Khata',
+          t: { en: 'Your own reminder message', hi: 'अपना रिमाइंडर संदेश' },
+          before: { en: 'The reminder text was fixed.', hi: 'रिमाइंडर का संदेश तय था।' },
+          now: { en: 'Reword the message with {name} and {amount}, use it once or save it as your default, and go back to the standard text any time.', hi: 'संदेश को {name} और {amount} के साथ बदलें, एक बार इस्तेमाल करें या अपना डिफ़ॉल्ट बना लें, और जब चाहें मानक संदेश पर लौटें।' } }
+        ,{ id: 'n17', tag: 'improved', area: 'Balance sheet',
+          t: { en: 'Business address under the heading', hi: 'हेडिंग के नीचे व्यापार का पता' },
+          before: { en: 'A sheet showed your shop name but not where the shop is.', hi: 'शीट पर दुकान का नाम दिखता था, पर दुकान कहाँ है यह नहीं।' },
+          now: { en: 'Add your shop\'s address in the layout. It prints under the heading, on screen and in the PDF, so people with the same name are easy to tell apart.', hi: 'लेआउट में दुकान का पता जोड़ें। वह हेडिंग के नीचे स्क्रीन और PDF दोनों में छपता है, ताकि एक जैसे नाम वालों में फ़र्क़ करना आसान हो।' } }
       ]
     },
     {
