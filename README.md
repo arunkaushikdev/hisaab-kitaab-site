@@ -15,6 +15,6 @@ Landing page and privacy policy for the Hisaab Kitaab Android app. Plain HTML, C
 
 ## Notes
 
-- Hindi and English toggle, and light and dark theme, are remembered in the browser.
+- Hindi and English toggle for the site text, and light and dark theme, are remembered in the browser.
 - Animations respect "reduce motion" in the visitor's system settings.
 - Sample names and numbers in the demos are made up.

@@ -36,7 +36,7 @@
       c_b1: 'Report an issue', c_b2: 'Join the testers',
       mail_su: 'Hisaab Kitaab issue report',
       mail_body: 'What happened:\n\n\nSteps to repeat it:\n\n\nPhone model and Android version:\n\nApp version: {v}\n',
-      foot_blurb: 'Private expense tracker and udhaar khata for Android. No account, no internet, no tracking.', foot_explore: 'Explore', foot_legal: 'Legal', top: 'Back to top'
+      foot_blurb: 'Private expense tracker and udhaar khata for Android. No account, data stays on your phone. Free with ads, Premium without.', foot_explore: 'Explore', foot_legal: 'Legal', top: 'Back to top'
     },
     hi: {
       n_home: 'होम', n_issues: 'इश्यू', n_join: 'जुड़ें', n_priv: 'प्राइवेसी', n_faq: 'सवाल', n_priv_full: 'प्राइवेसी पॉलिसी', n_terms: 'उपयोग की शर्तें',
@@ -63,7 +63,7 @@
       c_b1: 'समस्या बताएँ', c_b2: 'टेस्टर बनें',
       mail_su: 'हिसाब किताब: समस्या की रिपोर्ट',
       mail_body: 'क्या हुआ:\n\n\nदोबारा कैसे हो:\n\n\nफ़ोन का मॉडल और Android वर्शन:\n\nऐप वर्शन: {v}\n',
-      foot_blurb: 'Android के लिए निजी खर्च ट्रैकर और उधार खाता। कोई अकाउंट नहीं, इंटरनेट नहीं, ट्रैकिंग नहीं।', foot_explore: 'देखें', foot_legal: 'क़ानूनी', top: 'ऊपर जाएँ'
+      foot_blurb: 'Android के लिए निजी खर्च ट्रैकर और उधार खाता। कोई अकाउंट नहीं, डेटा फ़ोन में। फ़्री विज्ञापनों के साथ, Premium बिना विज्ञापन।', foot_explore: 'देखें', foot_legal: 'क़ानूनी', top: 'ऊपर जाएँ'
     }
   };
 

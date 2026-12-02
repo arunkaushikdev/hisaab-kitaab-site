@@ -2,7 +2,7 @@
    Every text has en + hi. No dates are promised for upcoming items. */
 window.HK_ISSUES = {
   version: '1.0.1',
-  updated: '30 Nov 2026',
+  updated: '2 Dec 2026',
 
   /* Fixed and improved. tag: fixed | improved | hardened */
   releases: [
@@ -47,7 +47,7 @@ window.HK_ISSUES = {
         ,{ id: 'g8', tag: 'fixed', area: 'More',
           t: { en: 'No way to know about app updates', hi: 'ऐप अपडेट का पता चलने का कोई तरीका नहीं था' },
           before: { en: 'A new version could be live on Google Play and nothing in the app would tell you.', hi: 'Google Play पर नया वर्ज़न आ जाता था और ऐप में कुछ पता नहीं चलता था।' },
-          now: { en: 'More has a "Check for update" card, and Home shows an Update banner by itself when a newer version is ready. It uses Google Play, so the app still needs no internet permission.', hi: 'More में "अपडेट देखें" कार्ड है, और नया वर्ज़न तैयार होने पर Home पर अपने-आप Update बैनर दिखता है। यह Google Play से चलता है, इसलिए ऐप को अब भी इंटरनेट अनुमति नहीं चाहिए।' } }
+          now: { en: 'More has a "Check for update" card, and Home shows an Update banner by itself when a newer version is ready. It uses Google Play.', hi: 'More में "अपडेट देखें" कार्ड है, और नया वर्ज़न तैयार होने पर Home पर अपने-आप Update बैनर दिखता है। यह Google Play से चलता है।' } }
         ,{ id: 'g9', tag: 'fixed', area: 'Khata',
           t: { en: 'Balance sheet had no address', hi: 'बैलेंस शीट में पता नहीं था' },
           before: { en: 'A khata only kept a name and phone number, so the balance sheet could not show where the person lives or works.', hi: 'खाते में सिर्फ़ नाम और फ़ोन नंबर रहता था, इसलिए बैलेंस शीट पर व्यक्ति का पता नहीं दिखता था।' },
@@ -83,7 +83,7 @@ window.HK_ISSUES = {
         ,{ id: 'g17', tag: 'improved', area: 'Khata',
           t: { en: 'Remind the person who owes you', hi: 'उधार लौटाने वाले को याद दिलाएँ' },
           before: { en: 'To ask for your money you had to leave the app and type a message yourself.', hi: 'पैसे माँगने के लिए ऐप छोड़कर ख़ुद संदेश लिखना पड़ता था।' },
-          now: { en: 'On a person who owes you, tap Remind. A ready message goes through WhatsApp, SMS or any app you pick, or you can call. The app still needs no internet permission.', hi: 'जिसे आपका पैसा देना है उसके पेज पर याद दिलाएँ दबाएँ। तैयार संदेश WhatsApp, SMS या आपके चुने किसी भी ऐप से जाता है, या सीधे कॉल करें। ऐप को अब भी इंटरनेट अनुमति नहीं चाहिए।' } }
+          now: { en: 'On a person who owes you, tap Remind. A ready message goes through WhatsApp, SMS or any app you pick, or you can call.', hi: 'जिसे आपका पैसा देना है उसके पेज पर याद दिलाएँ दबाएँ। तैयार संदेश WhatsApp, SMS या आपके चुने किसी भी ऐप से जाता है, या सीधे कॉल करें।' } }
         ,{ id: 'g18', tag: 'improved', area: 'More',
           t: { en: 'App lock', hi: 'ऐप लॉक' },
           before: { en: 'Anyone who picked up your unlocked phone could open your khata.', hi: 'आपका अनलॉक फ़ोन जिसके हाथ लगे, वह आपका खाता खोल सकता था।' },
@@ -100,6 +100,34 @@ window.HK_ISSUES = {
           t: { en: 'Opening balance sat in the middle of the entries', hi: 'ओपनिंग बैलेंस एंट्री के बीच में दिखता था' },
           before: { en: 'On a person\'s page the opening balance was sorted by the day it was typed in, so it showed up in the middle. The balance sheet already had it first.', hi: 'व्यक्ति के पेज पर ओपनिंग बैलेंस उस दिन के हिसाब से लगता था जब उसे लिखा गया, इसलिए बीच में दिखता था। बैलेंस शीट में वह पहले से सबसे पहले था।' },
           now: { en: 'It is now always the first entry of the khata: last in the newest-first list, dated like the earliest entry, the same as on the balance sheet.', hi: 'अब वह हमेशा खाते की पहली एंट्री है: नए-से-पुराने की सूची में सबसे नीचे, सबसे पुरानी एंट्री की तारीख़ के साथ, बैलेंस शीट जैसा।' } }
+        ,{ id: 'n1', tag: 'improved', area: 'Languages',
+          t: { en: '18 languages across the whole app', hi: 'पूरे ऐप में 18 भाषाएँ' },
+          before: { en: 'Only Hindi and English were available.', hi: 'सिर्फ़ हिंदी और अंग्रेज़ी थीं।' },
+          now: { en: 'Pick from Hindi, English, Bengali, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Punjabi, Urdu, Nepali, Indonesian, Spanish, Arabic, Portuguese, French and Swahili. Every screen and the balance sheet follow it. Arabic and Urdu flip the layout right to left after a restart.', hi: 'हिंदी, अंग्रेज़ी, बांग्ला, मराठी, गुजराती, तमिल, तेलुगु, कन्नड़, मलयालम, पंजाबी, उर्दू, नेपाली, इंडोनेशियाई, स्पेनिश, अरबी, पुर्तगाली, फ़्रेंच और स्वाहिली में से चुनें। हर स्क्रीन और बैलेंस शीट उसी में दिखती है। अरबी और उर्दू में रीस्टार्ट के बाद लेआउट दाएँ से बाएँ हो जाता है।' } }
+        ,{ id: 'n2', tag: 'fixed', area: 'Khata',
+          t: { en: 'Dr / Cr stayed the same after changing language', hi: 'भाषा बदलने पर Dr / Cr वैसा ही रहता था' },
+          before: { en: 'Dr / Cr was switched on for everyone, so it kept showing in languages where it means nothing.', hi: 'Dr / Cr सबके लिए चालू था, इसलिए उन भाषाओं में भी दिखता था जहाँ उसका मतलब नहीं।' },
+          now: { en: 'It is on by default only in English. Changing language resets it unless you chose On or Off yourself in settings.', hi: 'यह सिर्फ़ अंग्रेज़ी में डिफ़ॉल्ट चालू है। भाषा बदलने पर यह बदल जाता है, जब तक आपने सेटिंग में ख़ुद चालू या बंद न चुना हो।' } }
+        ,{ id: 'n3', tag: 'fixed', area: 'Layout',
+          t: { en: 'Text spilled out of boxes in long languages', hi: 'लंबी भाषाओं में टेक्स्ट डिब्बों से बाहर निकलता था' },
+          before: { en: 'Longer words in some languages ran past buttons, cards and dialogs.', hi: 'कुछ भाषाओं के लंबे शब्द बटन, कार्ड और डायलॉग से बाहर चले जाते थे।' },
+          now: { en: 'Every screen was reworked so text wraps, shrinks or truncates inside its container, and dialogs scroll on small phones.', hi: 'हर स्क्रीन ऐसी बनाई गई कि टेक्स्ट अपने डिब्बे के अंदर ही लिपटे, छोटा हो या कटे, और छोटे फ़ोन पर डायलॉग स्क्रॉल हों।' } }
+        ,{ id: 'n4', tag: 'improved', area: 'Balance sheet',
+          t: { en: 'Balance sheet templates and your own layout', hi: 'बैलेंस शीट टेम्पलेट और अपना लेआउट' },
+          before: { en: 'There was one fixed balance sheet design.', hi: 'बैलेंस शीट का एक ही तय डिज़ाइन था।' },
+          now: { en: 'Choose Classic, Modern or Compact, or pick and order the columns yourself. The same layout is used on screen, in print and in the PDF.', hi: 'Classic, Modern या Compact चुनें, या कॉलम ख़ुद चुनें और क्रम बदलें। वही लेआउट स्क्रीन, प्रिंट और PDF में दिखता है।' } }
+        ,{ id: 'n5', tag: 'improved', area: 'Premium',
+          t: { en: 'Free with ads, Premium without', hi: 'विज्ञापनों के साथ फ़्री, Premium बिना विज्ञापन' },
+          before: { en: 'The app had no way to support its development.', hi: 'ऐप के विकास को सहारा देने का कोई तरीक़ा नहीं था।' },
+          now: { en: 'The free version shows ads (banner and a few full-screen ones, never while you type). Premium (monthly, yearly or lifetime, through Google Play) removes them. No feature is locked behind Premium.', hi: 'फ़्री वर्शन में विज्ञापन दिखते हैं (बैनर और कुछ फ़ुल-स्क्रीन, टाइप करते समय कभी नहीं)। Premium (मासिक, सालाना या लाइफ़टाइम, Google Play से) उन्हें हटा देता है। कोई फ़ीचर Premium के पीछे बंद नहीं है।' } }
+        ,{ id: 'n6', tag: 'improved', area: 'Security',
+          t: { en: 'App lock uses your phone lock', hi: 'ऐप लॉक आपके फ़ोन के लॉक से' },
+          before: { en: 'App lock needed a separate PIN.', hi: 'ऐप लॉक के लिए अलग PIN चाहिए था।' },
+          now: { en: 'Turn on App lock and the app asks for the same PIN, pattern, fingerprint or face you use to unlock your phone.', hi: 'ऐप लॉक चालू करें तो ऐप वही PIN, पैटर्न, फ़िंगरप्रिंट या फ़ेस माँगता है जिससे आप फ़ोन खोलते हैं।' } }
+        ,{ id: 'n7', tag: 'improved', area: 'Permissions',
+          t: { en: 'Clear permission pop-ups', hi: 'अनुमति के साफ़ पॉप-अप' },
+          before: { en: 'Android\'s permission prompt appeared without saying why.', hi: 'Android का अनुमति पॉप-अप बिना वजह बताए आ जाता था।' },
+          now: { en: 'Before notifications, contacts or sound permissions, the app explains in your language what it is for and lets you say no.', hi: 'नोटिफ़िकेशन, कॉन्टैक्ट या साउंड की अनुमति से पहले ऐप आपकी भाषा में वजह बताता है और मना करने देता है।' } }
       ]
     },
     {
@@ -156,9 +184,9 @@ window.HK_ISSUES = {
           before: { en: 'Delete and download buttons on the person page stayed in one spot.', hi: 'व्यक्ति के पेज पर डिलीट और डाउनलोड बटन एक ही जगह टिके रहते थे।' },
           now: { en: 'Drag them out of the way. Long-press a button to see its name.', hi: 'उन्हें रास्ते से हटाने के लिए खिसकाएँ। नाम देखने के लिए बटन को दबाए रखें।' } },
         { id: 'f12', tag: 'hardened', area: 'Privacy',
-          t: { en: 'Release app asks for no internet', hi: 'रिलीज़ ऐप इंटरनेट की इजाज़त नहीं माँगता' },
-          before: { en: 'The internet permission was present in every build.', hi: 'इंटरनेट की इजाज़त हर बिल्ड में थी।' },
-          now: { en: 'It lives only in the debug build. The Play release requests no network access.', hi: 'अब यह सिर्फ़ डीबग बिल्ड में है। Play वाला रिलीज़ ऐप किसी नेटवर्क की इजाज़त नहीं माँगता।' } }
+          t: { en: 'Internet is used only for ads and purchases', hi: 'इंटरनेट सिर्फ़ विज्ञापन और ख़रीदारी के लिए' },
+          before: { en: 'The release app asked for no network access at all.', hi: 'रिलीज़ ऐप कोई नेटवर्क इजाज़त नहीं माँगता था।' },
+          now: { en: 'The free version now shows Google ads and Premium is bought through Google Play, so the app uses the internet for those two things. Your entries, khata and backups are never uploaded.', hi: 'फ़्री वर्शन में अब Google विज्ञापन हैं और Premium Google Play से ख़रीदा जाता है, इसलिए ऐप इन दो कामों के लिए इंटरनेट इस्तेमाल करता है। आपकी एंट्री, खाते और बैकअप कभी अपलोड नहीं होते।' } }
       ]
     }
   ],
@@ -212,9 +240,6 @@ window.HK_ISSUES = {
     { id: 'u6', lane: 'planned', icon: 'rocket', area: 'Home',
       t: { en: 'Khata summary on Home', hi: 'होम पर खाते का सार' },
       d: { en: 'Total you will get, total you will give, and the biggest balances at a glance.', hi: 'कुल कितना मिलना है, कितना देना है, और सबसे बड़े बकाए एक नज़र में।' } },
-    { id: 'u7', lane: 'planned', icon: 'type', area: 'Look',
-      t: { en: 'More languages', hi: 'और भाषाएँ' },
-      d: { en: 'Marathi, Gujarati, Punjabi and other Indian languages after Hindi and English.', hi: 'हिंदी और अंग्रेज़ी के बाद मराठी, गुजराती, पंजाबी और बाकी भारतीय भाषाएँ।' } },
     { id: 'u8', lane: 'planned', icon: 'clock', area: 'Reminders',
       t: { en: 'Choose the reminder time', hi: 'रिमाइंडर का समय चुनें' },
       d: { en: 'Pick the hour your bill reminders arrive.', hi: 'तय करें कि बिल रिमाइंडर किस घंटे आए।' } },
@@ -229,7 +254,7 @@ window.HK_ISSUES = {
       d: { en: 'Only if you choose to turn it on. Local-first stays the default.', hi: 'सिर्फ़ तब, जब आप चालू करें। डेटा फ़ोन में रखना ही डिफ़ॉल्ट रहेगा।' } },
     { id: 'u12', lane: 'exploring', icon: 'mail', area: 'Khata',
       t: { en: 'UPI payment request', hi: 'UPI से पैसे माँगना' },
-      d: { en: 'Send a pay link with the reminder, if it can be done without adding an internet permission.', hi: 'याद दिलाने के साथ पे लिंक भेजना, अगर इंटरनेट अनुमति जोड़े बिना हो सके।' } },
+      d: { en: 'Send a pay link with the reminder, if it can be done without uploading your data.', hi: 'याद दिलाने के साथ पे लिंक भेजना, अगर आपका डेटा अपलोड किए बिना हो सके।' } },
     { id: 'u13', lane: 'exploring', icon: 'shield', area: 'Scope',
       t: { en: 'Not planned: GST billing, inventory, staff', hi: 'योजना में नहीं: GST बिलिंग, स्टॉक, स्टाफ़' },
       d: { en: 'Hisaab Kitaab stays a simple, private khata. Apps like Vyapar already do billing well.', hi: 'हिसाब किताब एक सरल, निजी खाता ही रहेगा। बिलिंग के लिए Vyapar जैसे ऐप पहले से अच्छे हैं।' } }
