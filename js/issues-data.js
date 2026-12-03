@@ -7,13 +7,13 @@ window.HK_ISSUES = {
   /* Fixed and improved. tag: fixed | improved | hardened */
   releases: [
     {
-      v: '1.0.6',
+      v: '1.0.7',
       next: true,
       status: { en: 'Release 1 · next update', hi: 'रिलीज़ 1 · अगला अपडेट' },
       date: { en: 'Coming soon', hi: 'जल्द आ रहा है' },
       note: {
-        en: 'Release 1 is version 1.0.6, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
-        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.6, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
+        en: 'Release 1 is version 1.0.7, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
+        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.7, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
       },
       items: [
         { id: 'g1', tag: 'fixed', area: 'Khata',
