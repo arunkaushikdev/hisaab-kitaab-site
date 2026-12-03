@@ -7,13 +7,13 @@ window.HK_ISSUES = {
   /* Fixed and improved. tag: fixed | improved | hardened */
   releases: [
     {
-      v: '1.0.5',
+      v: '1.0.6',
       next: true,
       status: { en: 'Release 1 · next update', hi: 'रिलीज़ 1 · अगला अपडेट' },
       date: { en: 'Coming soon', hi: 'जल्द आ रहा है' },
       note: {
-        en: 'Release 1 is version 1.0.5, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
-        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.5, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
+        en: 'Release 1 is version 1.0.6, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
+        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.6, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
       },
       items: [
         { id: 'g1', tag: 'fixed', area: 'Khata',
@@ -197,6 +197,14 @@ window.HK_ISSUES = {
           t: { en: 'Updated Google Play Billing', hi: 'Google Play Billing अपडेट' },
           before: { en: 'The app used an older Play Billing version that Google no longer accepts for new uploads.', hi: 'ऐप पुराना Play Billing वर्ज़न इस्तेमाल करता था, जिसे Google अब नए अपलोड के लिए नहीं मानता।' },
           now: { en: 'Premium now runs on Play Billing 8, with automatic reconnection, so plans load more reliably.', hi: 'Premium अब Play Billing 8 पर चलता है, ऑटोमैटिक री-कनेक्शन के साथ, इसलिए प्लान ज़्यादा भरोसे से लोड होते हैं।' } }
+        ,{ id: 'n25', tag: 'fixed', area: 'Bills',
+          t: { en: 'Deleting a bill payment now un-pays the bill', hi: 'बिल के भुगतान की एंट्री डिलीट करने पर बिल अनपेड हो जाता है' },
+          before: { en: 'Deleting a paid bill\'s entry from Home left the bill marked paid, so Home showed zero while Bills still showed it as paid.', hi: 'चुकाए बिल की एंट्री होम से डिलीट करने पर बिल चुकाया ही रहता था, इसलिए होम पर ज़ीरो दिखता और बिल सूची में चुकाया।' },
+          now: { en: 'The bill goes back to unpaid, and the next month\'s bill that payment had created is removed. Undo brings everything back.', hi: 'बिल वापस अनपेड हो जाता है और उस भुगतान से बना अगले महीने का बिल हट जाता है। अनडू करने पर सब वापस आ जाता है।' } },
+        { id: 'n26', tag: 'improved', area: 'Bills',
+          t: { en: 'Clearer locked-bill card', hi: 'लॉक बिल का साफ़ कार्ड' },
+          before: { en: 'The opening date was squeezed into the button and the card looked cramped.', hi: 'खुलने की तारीख़ बटन में ठूँसी थी और कार्ड भरा-भरा दिखता था।' },
+          now: { en: 'The button stays short and greyed. The recurring tag and the lock note sit on their own rows.', hi: 'बटन छोटा और फीका रहता है। रिकरिंग टैग और लॉक का नोट अपनी अलग पंक्ति में हैं।' } }
       ]
     },
     {
