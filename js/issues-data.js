@@ -200,7 +200,7 @@ window.HK_ISSUES = {
         ,{ id: 'n25', tag: 'fixed', area: 'Bills',
           t: { en: 'Deleting a bill payment now un-pays the bill', hi: 'बिल के भुगतान की एंट्री डिलीट करने पर बिल अनपेड हो जाता है' },
           before: { en: 'Deleting a paid bill\'s entry from Home left the bill marked paid, so Home showed zero while Bills still showed it as paid.', hi: 'चुकाए बिल की एंट्री होम से डिलीट करने पर बिल चुकाया ही रहता था, इसलिए होम पर ज़ीरो दिखता और बिल सूची में चुकाया।' },
-          now: { en: 'The bill goes back to unpaid, and the next month\'s bill that payment had created is removed. Undo brings everything back.', hi: 'बिल वापस अनपेड हो जाता है और उस भुगतान से बना अगले महीने का बिल हट जाता है। अनडू करने पर सब वापस आ जाता है।' } },
+          now: { en: 'The bill goes back to unpaid, and the next month\'s bill that payment had created is removed. Undo brings everything back. Deleting a paid bill from the Bills tab does the same.', hi: 'बिल वापस अनपेड हो जाता है और उस भुगतान से बना अगले महीने का बिल हट जाता है। अनडू करने पर सब वापस आ जाता है। बिल टैब से चुकाया बिल डिलीट करने पर भी यही होता है।' } },
         { id: 'n26', tag: 'improved', area: 'Bills',
           t: { en: 'Clearer locked-bill card', hi: 'लॉक बिल का साफ़ कार्ड' },
           before: { en: 'The opening date was squeezed into the button and the card looked cramped.', hi: 'खुलने की तारीख़ बटन में ठूँसी थी और कार्ड भरा-भरा दिखता था।' },
