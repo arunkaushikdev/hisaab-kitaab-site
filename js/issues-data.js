@@ -172,6 +172,7 @@ window.HK_ISSUES = {
           t: { en: 'Opening and closing in the ledger card', hi: 'लेजर कार्ड में ओपनिंग और क्लोज़िंग' },
           before: { en: 'The ledger card on Home showed only Dr / Cr for the chosen period.', hi: 'होम के लेजर कार्ड में सिर्फ़ चुनी हुई अवधि का Dr / Cr दिखता था।' },
           now: { en: 'It also shows what was outstanding at the start and at the end of that period, so you can check last month too.', hi: 'अब उस अवधि की शुरुआत और अंत में बकाया कितना था, यह भी दिखता है, इसलिए पिछला महीना भी देख सकते हैं।' }
+        }
         ,{ id: 'n19', tag: 'fixed', area: 'Entries',
           t: { en: 'Deleted entries came back after a tap', hi: 'डिलीट की हुई एंट्री वापस आ जाती थीं' },
           before: { en: 'After a delete, an invisible Undo button stayed on screen. A tap near the bottom restored the entries, so they looked doubled and impossible to delete.', hi: 'डिलीट के बाद अनडू का अदृश्य बटन स्क्रीन पर रह जाता था। नीचे के पास टैप करने पर एंट्री वापस आ जाती थीं, इसलिए वे दोगुनी दिखती थीं और डिलीट नहीं होती थीं।' },
@@ -196,7 +197,6 @@ window.HK_ISSUES = {
           t: { en: 'Updated Google Play Billing', hi: 'Google Play Billing अपडेट' },
           before: { en: 'The app used an older Play Billing version that Google no longer accepts for new uploads.', hi: 'ऐप पुराना Play Billing वर्ज़न इस्तेमाल करता था, जिसे Google अब नए अपलोड के लिए नहीं मानता।' },
           now: { en: 'Premium now runs on Play Billing 8, with automatic reconnection, so plans load more reliably.', hi: 'Premium अब Play Billing 8 पर चलता है, ऑटोमैटिक री-कनेक्शन के साथ, इसलिए प्लान ज़्यादा भरोसे से लोड होते हैं।' } }
-        }
       ]
     },
     {
