@@ -2,18 +2,18 @@
    Every text has en + hi. No dates are promised for upcoming items. */
 window.HK_ISSUES = {
   version: '1.0.1',
-  updated: '2 Dec 2026',
+  updated: '3 Dec 2026',
 
   /* Fixed and improved. tag: fixed | improved | hardened */
   releases: [
     {
-      v: '1.0.4',
+      v: '1.0.5',
       next: true,
       status: { en: 'Release 1 · next update', hi: 'रिलीज़ 1 · अगला अपडेट' },
       date: { en: 'Coming soon', hi: 'जल्द आ रहा है' },
       note: {
-        en: 'Release 1 is version 1.0.4, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
-        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.4, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
+        en: 'Release 1 is version 1.0.5, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
+        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.5, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
       },
       items: [
         { id: 'g1', tag: 'fixed', area: 'Khata',
@@ -172,6 +172,30 @@ window.HK_ISSUES = {
           t: { en: 'Opening and closing in the ledger card', hi: 'लेजर कार्ड में ओपनिंग और क्लोज़िंग' },
           before: { en: 'The ledger card on Home showed only Dr / Cr for the chosen period.', hi: 'होम के लेजर कार्ड में सिर्फ़ चुनी हुई अवधि का Dr / Cr दिखता था।' },
           now: { en: 'It also shows what was outstanding at the start and at the end of that period, so you can check last month too.', hi: 'अब उस अवधि की शुरुआत और अंत में बकाया कितना था, यह भी दिखता है, इसलिए पिछला महीना भी देख सकते हैं।' }
+        ,{ id: 'n19', tag: 'fixed', area: 'Entries',
+          t: { en: 'Deleted entries came back after a tap', hi: 'डिलीट की हुई एंट्री वापस आ जाती थीं' },
+          before: { en: 'After a delete, an invisible Undo button stayed on screen. A tap near the bottom restored the entries, so they looked doubled and impossible to delete.', hi: 'डिलीट के बाद अनडू का अदृश्य बटन स्क्रीन पर रह जाता था। नीचे के पास टैप करने पर एंट्री वापस आ जाती थीं, इसलिए वे दोगुनी दिखती थीं और डिलीट नहीं होती थीं।' },
+          now: { en: 'The Undo button disappears together with its message, so a stray tap can no longer bring entries back.', hi: 'अनडू बटन अब संदेश के साथ ही गायब हो जाता है, इसलिए ग़लती से टैप करने पर एंट्री वापस नहीं आतीं।' } },
+        { id: 'n20', tag: 'improved', area: 'Entries',
+          t: { en: 'Time shown on every entry', hi: 'हर एंट्री पर समय' },
+          before: { en: 'Entries showed only the day, so you could not tell when one was created.', hi: 'एंट्री पर सिर्फ़ दिन दिखता था, इसलिए पता नहीं चलता था कि वह कब बनी।' },
+          now: { en: 'Every entry now shows the time as well, and paid bills show the time they were paid.', hi: 'अब हर एंट्री पर समय भी दिखता है, और चुकाए गए बिल पर चुकाने का समय।' } },
+        { id: 'n21', tag: 'improved', area: 'Bills',
+          t: { en: 'Recurring bills: continue or stop when you pay', hi: 'रिकरिंग बिल: चुकाते समय जारी रखें या बंद करें' },
+          before: { en: 'Paying a monthly bill always created next month\'s bill, with no way to end it.', hi: 'मासिक बिल चुकाने पर अगले महीने का बिल अपने आप बन जाता था, और उसे रोकने का तरीका नहीं था।' },
+          now: { en: 'Mark paid now asks whether the bill should continue next month. Stop, and it moves to paid for good. Continue, and next month\'s bill is created.', hi: 'चुकाया दबाने पर अब पूछा जाता है कि बिल अगले महीने जारी रखना है या नहीं। बंद करें तो वह हमेशा के लिए चुकाया में चला जाता है। जारी रखें तो अगले महीने का बिल बन जाता है।' } },
+        { id: 'n22', tag: 'hardened', area: 'Bills',
+          t: { en: 'Next month\'s bill is locked until its reminder day', hi: 'अगले महीने का बिल रिमाइंडर के दिन तक बंद' },
+          before: { en: 'Next month\'s bill could be marked paid straight away, so the same month could be paid twice by mistake.', hi: 'अगले महीने का बिल तुरंत चुकाया जा सकता था, इसलिए ग़लती से एक ही महीने का भुगतान दो बार हो सकता था।' },
+          now: { en: 'You can still edit it, but Mark paid stays disabled until the reminder day (or the due date), and shows when it opens.', hi: 'आप उसे बदल सकते हैं, पर चुकाया बटन रिमाइंडर के दिन (या देय तारीख़) तक बंद रहता है और बताता है कि कब खुलेगा।' } },
+        { id: 'n23', tag: 'improved', area: 'Entries',
+          t: { en: 'Recurring bills are marked in your entries', hi: 'एंट्री में रिकरिंग बिल की पहचान' },
+          before: { en: 'A paid recurring bill looked like any other expense.', hi: 'चुकाया हुआ रिकरिंग बिल आम ख़र्च जैसा ही दिखता था।' },
+          now: { en: 'It carries a Recurring bill tag, in the bills list and in your entries.', hi: 'उस पर रिकरिंग बिल का टैग दिखता है, बिल सूची में भी और एंट्री में भी।' } },
+        { id: 'n24', tag: 'hardened', area: 'Premium',
+          t: { en: 'Updated Google Play Billing', hi: 'Google Play Billing अपडेट' },
+          before: { en: 'The app used an older Play Billing version that Google no longer accepts for new uploads.', hi: 'ऐप पुराना Play Billing वर्ज़न इस्तेमाल करता था, जिसे Google अब नए अपलोड के लिए नहीं मानता।' },
+          now: { en: 'Premium now runs on Play Billing 8, with automatic reconnection, so plans load more reliably.', hi: 'Premium अब Play Billing 8 पर चलता है, ऑटोमैटिक री-कनेक्शन के साथ, इसलिए प्लान ज़्यादा भरोसे से लोड होते हैं।' } }
         }
       ]
     },
