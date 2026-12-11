@@ -7,13 +7,13 @@ window.HK_ISSUES = {
   /* Fixed and improved. tag: fixed | improved | hardened */
   releases: [
     {
-      v: '1.0.7',
+      v: '1.0.8',
       next: true,
       status: { en: 'Release 1 · next update', hi: 'रिलीज़ 1 · अगला अपडेट' },
       date: { en: 'Coming soon', hi: 'जल्द आ रहा है' },
       note: {
-        en: 'Release 1 is version 1.0.7, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
-        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.7, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
+        en: 'Release 1 is version 1.0.8, the build we are taking to everyone. It has the fixes our testers asked for, plus the four things a khata app must have: Undo, a backup reminder, a payment reminder for the person who owes you, and an app lock. Everything after Release 1 is listed under Upcoming.',
+        hi: 'रिलीज़ 1 यानी वर्ज़न 1.0.8, वह बिल्ड जो हम सबके लिए ला रहे हैं। इसमें टेस्टरों के बताए फ़िक्स हैं और खाता ऐप की चार ज़रूरी चीज़ें: अनडू, बैकअप रिमाइंडर, उधार लौटाने वाले को याद दिलाना, और ऐप लॉक। रिलीज़ 1 के बाद का सब कुछ आने वाला में है।'
       },
       items: [
         { id: 'g1', tag: 'fixed', area: 'Khata',
@@ -204,7 +204,11 @@ window.HK_ISSUES = {
         { id: 'n26', tag: 'improved', area: 'Bills',
           t: { en: 'Clearer locked-bill card', hi: 'लॉक बिल का साफ़ कार्ड' },
           before: { en: 'The opening date was squeezed into the button and the card looked cramped.', hi: 'खुलने की तारीख़ बटन में ठूँसी थी और कार्ड भरा-भरा दिखता था।' },
-          now: { en: 'The button stays short and greyed. The recurring tag and the lock note sit on their own rows.', hi: 'बटन छोटा और फीका रहता है। रिकरिंग टैग और लॉक का नोट अपनी अलग पंक्ति में हैं।' } }
+          now: { en: 'The button stays short and greyed. The recurring tag and the lock note sit on their own rows.', hi: 'बटन छोटा और फीका रहता है। रिकरिंग टैग और लॉक का नोट अपनी अलग पंक्ति में हैं।' } },
+        { id: 'n27', tag: 'improved', area: 'Bills',
+          t: { en: 'Leaner "Mark paid" dialog', hi: 'छोटा और साफ़ "चुकाया" डायलॉग' },
+          before: { en: 'On a monthly bill the Paid button was too bulky and its long label swelled it up.', hi: 'मासिक बिल पर "चुकाया" बटन बहुत भारी था और लंबा लेबल उसे फुला देता था।' },
+          now: { en: 'The choices sit one under another: Paid, Paid and stop repeating, then a small Cancel. The dialog is shorter and the buttons are slimmer.', hi: 'विकल्प एक के नीचे एक हैं: चुकाया, चुकाया और दोहराना बंद, फिर छोटा रद्द। डायलॉग छोटा है और बटन पतले हैं।' } }
       ]
     },
     {
