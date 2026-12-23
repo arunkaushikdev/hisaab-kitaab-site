@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hisaab Kitaab: Privacy Policy</title>
-  <meta name="description" content="Privacy policy for the Hisaab Kitaab Android app. Your data stays on your phone.">
+  <meta name="description" content="Privacy policy for the Hisaab Kitaab Android app. Your data stays on your phone; the optional Premium Google Drive backup goes only to your own Google Drive.">
   <link rel="canonical" href="https://arunkaushikdev.github.io/hisaab-kitaab-site/privacy/">
   <meta name="theme-color" content="#0b5d4b">
   <link rel="icon" type="image/png" href="../assets/favicon-64.png">
@@ -29,28 +29,43 @@
 
 <main class="wrap doc">
   <h1>Privacy Policy</h1>
-  <p class="upd">Last updated: 2 December 2026</p>
+  <p class="upd">Last updated: 23 December 2026</p>
 
-  <div class="callout">In short: your data stays on your phone.</div>
+  <div class="callout">In short: your data stays on your phone. Only if you turn on the Premium Google Drive backup, copies also go to your own Google Drive, and nowhere else.</div>
 
   <p>Hisaab Kitaab ("the app") is an expense tracker and udhaar khata for Android. This policy explains what the app does with your information.</p>
 
   <h2>What the app stores</h2>
-  <p>Entries you add (expenses, income, khata entries, bills, people's names and optional phone numbers, notes and amounts) and your settings are stored in a database on your phone. The app has no account, no sign-in and no server. We do not receive, see or collect this information.</p>
+  <p>Entries you add (expenses, income, khata entries, bills, people's names and optional phone numbers, notes and amounts) and your settings are stored in a database on your phone. The app has no account of ours, no sign-in of ours and no server of ours. We do not receive, see or collect this information. The one optional exception, which sends copies to your own Google Drive and not to us, is the Google Drive backup described below.</p>
 
   <h2>Internet, ads and tracking</h2>
-  <p>Your entries, khata, bills, settings and backups are never uploaded; the app has no account and no server of ours. The app has no analytics code. It does use the internet for two things: showing ads in the free version, and handling Premium purchases.</p>
+  <p>Your entries, khata, bills, settings and backups are never sent to us; the app has no account and no server of ours. The app has no analytics code. It uses the internet for three things: showing ads in the free version, handling Premium purchases, and the optional Premium Google Drive backup.</p>
   <p><strong>Ads.</strong> The free version shows ads served by Google AdMob. AdMob may use your device's advertising ID and technical details (such as IP address, device and app information) to show and measure ads. Where the law requires it, the app first shows Google's consent form so you can accept or refuse personalised ads, and you can change that choice later in the app. Premium removes all ads. See <a href="https://policies.google.com/technologies/ads">how Google uses data from ads</a>.</p>
   <p><strong>Premium purchases.</strong> Premium (monthly or yearly subscription, or a one-time lifetime purchase) is sold and billed by Google Play. We do not see or store your payment details; Google Play tells the app only whether Premium is active. Subscriptions are managed and cancelled in Google Play.</p>
+
+  <div class="hl" id="drive-backup">
+    <h2>Google Drive backup <span class="tag">PREMIUM</span></h2>
+    <p>This is optional. It is off until you choose "Connect Google account" in the app, and it needs Premium.</p>
+    <ul>
+      <li><strong>What is sent:</strong> a backup of everything in the app (your entries, khata, people's names and phone numbers, bills, categories and notes). It goes from your phone straight to Google Drive. It does not pass through any server of ours.</li>
+      <li><strong>Where it goes:</strong> the hidden app folder of the Google account you pick, which only Hisaab Kitaab can open. It does not appear in your Drive and the app cannot see your other Drive files. The app asks Google for one permission only: <code>drive.appdata</code>.</li>
+      <li><strong>Who can read it:</strong> you, and Google as the host of your account. We cannot read it and we never receive it. If you turn on the optional passphrase, the backup is locked on your phone before it is sent (AES-256, key made from your passphrase), so it is unreadable without it. We cannot recover a forgotten passphrase, and then that backup cannot be opened by anyone. Without a passphrase, the backup file is stored readable and is protected by your Google account.</li>
+      <li><strong>When:</strong> when you tap "Back up now", and once a day in the background if you leave automatic backup on, even when the app is closed. The app keeps the newest five backups and deletes older ones from the app folder.</li>
+      <li><strong>Sign-in:</strong> you sign in on Google's own screen. We never see your Google password. The app only receives a short-lived access token from Google Play services.</li>
+      <li><strong>Stopping it:</strong> tap "Disconnect" in the app. To remove the permission completely, open your Google Account, then Security, then Third-party access, and remove Hisaab Kitaab. To delete the backups, open Google Drive settings on the web, choose Manage apps, and delete the hidden app data of Hisaab Kitaab.</li>
+      <li><strong>Premium ends:</strong> new backups stop. You can still restore the backups already in your Drive.</li>
+    </ul>
+    <p>Hisaab Kitaab's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. We use this information only to provide the backup and restore you ask for. We do not use it for ads, do not sell it, do not share it with anyone and do not let people read it.</p>
+  </div>
 
   <h2>Contacts</h2>
   <p>When you choose to pick a contact for a khata, Android shows its own contact picker and gives the app only the one contact you select (name and phone number). The app does not read your contact list.</p>
 
   <h2>Files you create</h2>
-  <p>Balance sheet PDFs and backup files are created only when you ask for them. You decide where they go: saved on your phone, or shared through an app you choose (for example WhatsApp, email or Drive). Once you share a file, the receiving app's own privacy policy applies. Backups are not encrypted, so keep them somewhere you trust.</p>
+  <p>Balance sheet PDFs and backup files are created only when you ask for them. You decide where they go: saved on your phone, or shared through an app you choose (for example WhatsApp, email or Drive). Once you share a file, the receiving app's own privacy policy applies. Backup files you save or share yourself are not encrypted, so keep them somewhere you trust. Backups sent to Google Drive are covered by the section above.</p>
 
   <h2>Notifications and permissions</h2>
-  <p>The app asks to show notifications so it can remind you of bills. Reminders are scheduled on your phone. It also uses "receive boot completed" to set reminders again after a restart, and "vibrate" for the vibration option. Spoken reminders use your phone's own text-to-speech engine. The "internet" permission is used for ads and purchases, and the "advertising ID" permission lets AdMob show ads. If you turn on App lock, the app asks Android to verify your phone's own screen lock (PIN, pattern, password, fingerprint or face); the app never receives your PIN, fingerprint or face data. The app can also ask to read contacts only when you pick one, and to show a payment reminder through the WhatsApp or SMS app you choose.</p>
+  <p>The app asks to show notifications so it can remind you of bills. Reminders are scheduled on your phone. It also uses "receive boot completed" to set reminders again after a restart, and "vibrate" for the vibration option. Spoken reminders use your phone's own text-to-speech engine. The "internet" permission is used for ads, purchases and the optional Google Drive backup, and the "advertising ID" permission lets AdMob show ads. If you turn on App lock, the app asks Android to verify your phone's own screen lock (PIN, pattern, password, fingerprint or face); the app never receives your PIN, fingerprint or face data. The app can also ask to read contacts only when you pick one, and to show a payment reminder through the WhatsApp or SMS app you choose.</p>
   <p>The app is available in 18 languages. Your language choice is stored on your phone only.</p>
 
   <h2>This website and tester sign-ups</h2>
@@ -60,7 +75,7 @@
   <p>The app is not directed to children under 13.</p>
 
   <h2>Deleting your data</h2>
-  <p>Your data is on your phone only. Uninstalling the app or clearing its storage deletes it. Backup files you saved or shared are separate; delete them yourself.</p>
+  <p>Your data is on your phone. Uninstalling the app or clearing its storage deletes it. Backup files you saved or shared, and backups in your Google Drive, are separate; delete them yourself (see the Google Drive backup section for how to remove the ones in Drive).</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, the new version will be published at this address with a new date.</p>
