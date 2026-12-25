@@ -10,10 +10,10 @@ window.HK_ISSUES = {
       v: '1.0.9',
       next: true,
       status: { en: 'Release 2 · planned', hi: 'रिलीज़ 2 · तय' },
-      date: { en: 'Next monthly update', hi: 'अगला मासिक अपडेट' },
+      date: { en: 'January 2027 (target)', hi: 'जनवरी 2027 (लक्ष्य)' },
       note: {
-        en: 'From now on we ship one update a month. Each update carries only features that are finished and tested on a real phone, and anything not ready moves to the next one. Release 2 is version 1.0.9.',
-        hi: 'अब से हम हर महीने एक अपडेट लाएँगे। हर अपडेट में सिर्फ़ वही फ़ीचर होंगे जो पूरे हो चुके हैं और असली फ़ोन पर परखे गए हैं। जो तैयार नहीं, वह अगले अपडेट में जाएगा। रिलीज़ 2 यानी वर्ज़न 1.0.9।'
+        en: 'From now on we ship one update a month. Each update carries only features that are finished and tested on a real phone, and anything not ready moves to the next one. Release 2 is version 1.0.9, planned for January 2027.',
+        hi: 'अब से हम हर महीने एक अपडेट लाएँगे। हर अपडेट में सिर्फ़ वही फ़ीचर होंगे जो पूरे हो चुके हैं और असली फ़ोन पर परखे गए हैं। जो तैयार नहीं, वह अगले अपडेट में जाएगा। रिलीज़ 2 यानी वर्ज़न 1.0.9, जनवरी 2027 के लिए तय।'
       },
       items: [
         { id: 'p1', tag: 'fixed', area: 'Bills',
@@ -325,7 +325,7 @@ window.HK_ISSUES = {
   upcoming: [
     { id: 'u14', lane: 'next', icon: 'clock', area: 'Backup',
       t: { en: '30-day free trial of Drive backup', hi: 'Drive बैकअप का 30 दिन का मुफ़्त ट्रायल' },
-      d: { en: 'Try it free for 30 days, only if you choose to. Your Drive copies stay if you stop, and you can restore or delete them any time.', hi: 'चाहें तो 30 दिन मुफ़्त आज़माएँ। रोकने पर Drive की कॉपी बनी रहती हैं, और आप उन्हें कभी भी रिस्टोर या डिलीट कर सकते हैं।' } },
+      d: { en: 'Planned for February 2027. Try it free for 30 days, only if you choose to. Your Drive copies stay if you stop, and you can restore or delete them any time.', hi: 'फ़रवरी 2027 के लिए तय। चाहें तो 30 दिन मुफ़्त आज़माएँ। रोकने पर Drive की कॉपी बनी रहती हैं, और आप उन्हें कभी भी रिस्टोर या डिलीट कर सकते हैं।' } },
     { id: 'u1', lane: 'next', icon: 'cal', area: 'Khata',
       t: { en: 'Due dates on entries', hi: 'एंट्री पर लौटाने की तारीख़' },
       d: { en: 'Set a date for when an udhaar should come back, and see who is due this week.', hi: 'तय करें कि उधार कब लौटना है, और देखें इस हफ़्ते किसका बकाया है।' } },
