@@ -406,8 +406,8 @@ window.HK_ISSUES = {
               "hi": "15 अप्रैल 2027 · v1.3.0"
           },
           "t": {
-              "en": "CSV and Excel export",
-              "hi": "CSV और Excel एक्सपोर्ट"
+              "en": "CSV export (opens in Excel)",
+              "hi": "CSV एक्सपोर्ट (Excel में खुलती है)"
           },
           "d": {
               "en": "Take your data out in a sheet you can open anywhere.",
