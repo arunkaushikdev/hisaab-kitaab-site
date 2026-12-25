@@ -26,7 +26,7 @@
       tag_fixed: 'Fixed', tag_improved: 'Improved', tag_hardened: 'Hardened',
       before: 'Before', now: 'Now', work: 'Workaround',
       st_planned: 'Fix planned', st_monitoring: 'Monitoring', st_investigating: 'Investigating', st_bydesign: 'By design',
-      lane_next: 'Right after Release 1', lane_planned: 'Planned', lane_exploring: 'Exploring',
+      lane_next: 'Jan to Apr 2027', lane_planned: 'May to Aug 2027', lane_exploring: 'Sep to Dec 2027', lane_later: 'Not planned',
       rel_status: 'Live in', items: 'changes',
       hot_t: 'No hotfixes so far', hot_d: 'The first tester build is the current build, and nothing urgent has had to be patched yet. If that changes, it appears here the same day.',
       hs1: 'You report', hs1d: 'Email us what happened.', hs2: 'We reproduce', hs2d: 'We try it on a real phone.', hs3: 'We fix', hs3d: 'A small, focused patch.', hs4: 'We list it', hs4d: 'It shows here with the version.',
@@ -53,7 +53,7 @@
       tag_fixed: 'ठीक किया', tag_improved: 'बेहतर किया', tag_hardened: 'मज़बूत किया',
       before: 'पहले', now: 'अब', work: 'उपाय',
       st_planned: 'फ़िक्स तय', st_monitoring: 'निगरानी में', st_investigating: 'जाँच जारी', st_bydesign: 'जानबूझकर',
-      lane_next: 'रिलीज़ 1 के तुरंत बाद', lane_planned: 'तय', lane_exploring: 'सोच रहे हैं',
+      lane_next: 'जन से अप्रैल 2027', lane_planned: 'मई से अगस्त 2027', lane_exploring: 'सितंबर से दिसंबर 2027', lane_later: 'योजना में नहीं',
       rel_status: 'लाइव:', items: 'बदलाव',
       hot_t: 'अब तक कोई हॉटफ़िक्स नहीं', hot_d: 'पहला टेस्टर बिल्ड ही मौजूदा बिल्ड है और अब तक कुछ भी जल्दी में ठीक नहीं करना पड़ा। ऐसा हुआ तो वह उसी दिन यहाँ दिखेगा।',
       hs1: 'आप बताएँ', hs1d: 'क्या हुआ, ईमेल करें।', hs2: 'हम दोहराएँ', hs2d: 'असली फ़ोन पर आज़माते हैं।', hs3: 'हम ठीक करें', hs3d: 'छोटा और सीधा पैच।', hs4: 'यहाँ लिखें', hs4d: 'वर्शन के साथ यहाँ दिखेगा।',
@@ -156,7 +156,7 @@
 
   function secUp() {
     var total = 0, cols = '';
-    ['next', 'planned', 'exploring'].forEach(function (lane) {
+    ['next', 'planned', 'exploring', 'later'].forEach(function (lane) {
       var items = D.upcoming.filter(function (u) {
         return u.lane === lane && match(hay(L(u.t), L(u.d), area(u.area), u.area, t('lane_' + lane)));
       });
@@ -164,7 +164,7 @@
       total += items.length;
       cols += '<div class="iss-lane ' + lane + ' rv"><div class="iss-lane-h"><span class="iss-lane-dot"></span><b>' + t('lane_' + lane) + '</b><em>' + items.length + '</em></div>' +
         items.map(function (u) {
-          return '<article class="iss-up"><span class="iss-up-ico">' + ico(u.icon) + '</span><div><span class="iss-area">' + esc(area(u.area)) + '</span><h3>' + esc(L(u.t)) + '</h3><p>' + esc(L(u.d)) + '</p></div></article>';
+          return '<article class="iss-up"><span class="iss-up-ico">' + ico(u.icon) + '</span><div><span class="iss-area">' + esc(area(u.area)) + '</span>' + (u.when ? '<span class="iss-when">' + esc(L(u.when)) + '</span>' : '') + '<h3>' + esc(L(u.t)) + '</h3><p>' + esc(L(u.d)) + '</p></div></article>';
         }).join('') + '</div>';
     });
     return { n: total, html: '<div class="iss-lanes">' + cols + '</div>' };

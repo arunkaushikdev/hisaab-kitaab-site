@@ -10,10 +10,10 @@ window.HK_ISSUES = {
       v: '1.0.9',
       next: true,
       status: { en: 'Release 2 · planned', hi: 'रिलीज़ 2 · तय' },
-      date: { en: 'January 2027 (target)', hi: 'जनवरी 2027 (लक्ष्य)' },
+      date: { en: '15 Jan 2027 (target)', hi: '15 जन 2027 (लक्ष्य)' },
       note: {
-        en: 'From now on we ship one update a month. Each update carries only features that are finished and tested on a real phone, and anything not ready moves to the next one. Release 2 is version 1.0.9, planned for January 2027.',
-        hi: 'अब से हम हर महीने एक अपडेट लाएँगे। हर अपडेट में सिर्फ़ वही फ़ीचर होंगे जो पूरे हो चुके हैं और असली फ़ोन पर परखे गए हैं। जो तैयार नहीं, वह अगले अपडेट में जाएगा। रिलीज़ 2 यानी वर्ज़न 1.0.9, जनवरी 2027 के लिए तय।'
+        en: 'From now on we ship one update a month. Each update carries only features that are finished and tested on a real phone, and anything not ready moves to the next one. Release 2 is version 1.0.9, planned for 15 January 2027.',
+        hi: 'अब से हम हर महीने एक अपडेट लाएँगे। हर अपडेट में सिर्फ़ वही फ़ीचर होंगे जो पूरे हो चुके हैं और असली फ़ोन पर परखे गए हैं। जो तैयार नहीं, वह अगले अपडेट में जाएगा। रिलीज़ 2 यानी वर्ज़न 1.0.9, 15 जनवरी 2027 के लिए तय।'
       },
       items: [
         { id: 'p1', tag: 'fixed', area: 'Bills',
@@ -321,46 +321,274 @@ window.HK_ISSUES = {
       w: { en: 'Lower the screen brightness at night.', hi: 'रात में स्क्रीन की ब्राइटनेस कम रखें।' } }
   ],
 
-  /* Roadmap. lane: next | planned | exploring. No dates promised. */
+  /* Roadmap: one release a month. lane: next (Jan to Apr) | planned (May to Aug) | exploring (Sep to Dec) | later (not planned).
+     `when` is the target date and version. Months are targets, not promises. */
   upcoming: [
-    { id: 'u14', lane: 'next', icon: 'clock', area: 'Backup',
-      t: { en: '30-day free trial of Drive backup', hi: 'Drive बैकअप का 30 दिन का मुफ़्त ट्रायल' },
-      d: { en: 'Planned for February 2027. Try it free for 30 days, only if you choose to. Your Drive copies stay if you stop, and you can restore or delete them any time.', hi: 'फ़रवरी 2027 के लिए तय। चाहें तो 30 दिन मुफ़्त आज़माएँ। रोकने पर Drive की कॉपी बनी रहती हैं, और आप उन्हें कभी भी रिस्टोर या डिलीट कर सकते हैं।' } },
-    { id: 'u1', lane: 'next', icon: 'cal', area: 'Khata',
-      t: { en: 'Due dates on entries', hi: 'एंट्री पर लौटाने की तारीख़' },
-      d: { en: 'Set a date for when an udhaar should come back, and see who is due this week.', hi: 'तय करें कि उधार कब लौटना है, और देखें इस हफ़्ते किसका बकाया है।' } },
-    { id: 'u2', lane: 'next', icon: 'search', area: 'Entries',
-      t: { en: 'Bill and receipt photos', hi: 'बिल और रसीद की फ़ोटो' },
-      d: { en: 'Attach a photo to an entry. It stays on your phone like everything else.', hi: 'एंट्री के साथ फ़ोटो जोड़ें। वह बाकी सब की तरह आपके फ़ोन में ही रहती है।' } },
-    { id: 'u3', lane: 'next', icon: 'arrow', area: 'Export',
-      t: { en: 'CSV and Excel export', hi: 'CSV और Excel एक्सपोर्ट' },
-      d: { en: 'Take your data out in a sheet you can open anywhere.', hi: 'अपना डेटा ऐसी शीट में निकालें जो कहीं भी खुल सके।' } },
-    { id: 'u4', lane: 'next', icon: 'bulb', area: 'Khata',
-      t: { en: 'Interest (byaj) on personal lending', hi: 'निजी उधार पर ब्याज' },
-      d: { en: 'Optional interest on money you lend, worked out for you.', hi: 'जो पैसा आपने उधार दिया उस पर वैकल्पिक ब्याज, अपने-आप गिना हुआ।' } },
-    { id: 'u5', lane: 'planned', icon: 'check', area: 'Khata',
-      t: { en: 'More than one khata book', hi: 'एक से ज़्यादा खाता बही' },
-      d: { en: 'Keep home and shop separate, each with its own people and totals.', hi: 'घर और दुकान अलग रखें, हर एक के अपने लोग और टोटल।' } },
-    { id: 'u6', lane: 'planned', icon: 'rocket', area: 'Home',
-      t: { en: 'Khata summary on Home', hi: 'होम पर खाते का सार' },
-      d: { en: 'Total you will get, total you will give, and the biggest balances at a glance.', hi: 'कुल कितना मिलना है, कितना देना है, और सबसे बड़े बकाए एक नज़र में।' } },
-    { id: 'u8', lane: 'planned', icon: 'clock', area: 'Reminders',
-      t: { en: 'Choose the reminder time', hi: 'रिमाइंडर का समय चुनें' },
-      d: { en: 'Pick the hour your bill reminders arrive.', hi: 'तय करें कि बिल रिमाइंडर किस घंटे आए।' } },
-    { id: 'u9', lane: 'planned', icon: 'moon', area: 'Look',
-      t: { en: 'Dark mode', hi: 'डार्क मोड' },
-      d: { en: 'A dark theme that is easy on the eyes at night.', hi: 'रात में आँखों को आराम देने वाली डार्क थीम।' } },
-    { id: 'u10', lane: 'planned', icon: 'cal', area: 'Home',
-      t: { en: 'See all for the chosen range', hi: 'चुनी हुई अवधि की पूरी सूची' },
-      d: { en: 'From Home, open every entry in the date range you picked.', hi: 'होम से, चुनी गई तारीख़ों की सारी एंट्री एक साथ खोलें।' } },
-    { id: 'u11', lane: 'exploring', icon: 'desk', area: 'Sync',
-      t: { en: 'Desktop version with opt-in sync', hi: 'डेस्कटॉप वर्शन, अपनी मर्ज़ी से सिंक' },
-      d: { en: 'Only if you choose to turn it on. Local-first stays the default.', hi: 'सिर्फ़ तब, जब आप चालू करें। डेटा फ़ोन में रखना ही डिफ़ॉल्ट रहेगा।' } },
-    { id: 'u12', lane: 'exploring', icon: 'mail', area: 'Khata',
-      t: { en: 'UPI payment request', hi: 'UPI से पैसे माँगना' },
-      d: { en: 'Send a pay link with the reminder, if it can be done without uploading your data.', hi: 'याद दिलाने के साथ पे लिंक भेजना, अगर आपका डेटा अपलोड किए बिना हो सके।' } },
-    { id: 'u13', lane: 'exploring', icon: 'shield', area: 'Scope',
-      t: { en: 'Not planned: GST billing, inventory, staff', hi: 'योजना में नहीं: GST बिलिंग, स्टॉक, स्टाफ़' },
-      d: { en: 'Hisaab Kitaab stays a simple, private khata. Apps like Vyapar already do billing well.', hi: 'हिसाब किताब एक सरल, निजी खाता ही रहेगा। बिलिंग के लिए Vyapar जैसे ऐप पहले से अच्छे हैं।' } }
+      {
+          "id": "u1",
+          "lane": "next",
+          "icon": "rocket",
+          "area": "Backup",
+          "when": {
+              "en": "15 Jan 2027 · v1.0.9",
+              "hi": "15 जन 2027 · v1.0.9"
+          },
+          "t": {
+              "en": "Google Drive backup and the Bills fix",
+              "hi": "Google Drive बैकअप और बिल का फ़िक्स"
+          },
+          "d": {
+              "en": "Premium can back up to Google Drive, and the Bills Pending total counts only what you can pay now. Details are under Fixed and improved.",
+              "hi": "Premium में Google Drive बैकअप, और बिल का पेंडिंग टोटल सिर्फ़ वही गिनता है जो आप अभी चुका सकते हैं। ब्योरा \"ठीक किया और बेहतर\" में है।"
+          }
+      },
+      {
+          "id": "u2",
+          "lane": "next",
+          "icon": "clock",
+          "area": "Backup",
+          "when": {
+              "en": "15 Feb 2027 · v1.1.0",
+              "hi": "15 फ़र 2027 · v1.1.0"
+          },
+          "t": {
+              "en": "30-day free trial of Drive backup",
+              "hi": "Drive बैकअप का 30 दिन का मुफ़्त ट्रायल"
+          },
+          "d": {
+              "en": "Try it free for 30 days, only if you choose to. Your Drive copies stay if you stop, and you can restore or delete them any time.",
+              "hi": "चाहें तो 30 दिन मुफ़्त आज़माएँ। रोकने पर Drive की कॉपी बनी रहती हैं, और आप उन्हें कभी भी रिस्टोर या डिलीट कर सकते हैं।"
+          }
+      },
+      {
+          "id": "u3",
+          "lane": "next",
+          "icon": "clock",
+          "area": "Reminders",
+          "when": {
+              "en": "15 Feb 2027 · v1.1.0",
+              "hi": "15 फ़र 2027 · v1.1.0"
+          },
+          "t": {
+              "en": "Choose the reminder time",
+              "hi": "रिमाइंडर का समय चुनें"
+          },
+          "d": {
+              "en": "Pick the hour your bill reminders arrive.",
+              "hi": "तय करें कि बिल रिमाइंडर किस घंटे आए।"
+          }
+      },
+      {
+          "id": "u4",
+          "lane": "next",
+          "icon": "cal",
+          "area": "Khata",
+          "when": {
+              "en": "15 Mar 2027 · v1.2.0",
+              "hi": "15 मार्च 2027 · v1.2.0"
+          },
+          "t": {
+              "en": "Due dates on entries",
+              "hi": "एंट्री पर लौटाने की तारीख़"
+          },
+          "d": {
+              "en": "Set a date for when an udhaar should come back, and see who is due this week.",
+              "hi": "तय करें कि उधार कब लौटना है, और देखें इस हफ़्ते किसका बकाया है।"
+          }
+      },
+      {
+          "id": "u5",
+          "lane": "next",
+          "icon": "arrow",
+          "area": "Export",
+          "when": {
+              "en": "15 Apr 2027 · v1.3.0",
+              "hi": "15 अप्रैल 2027 · v1.3.0"
+          },
+          "t": {
+              "en": "CSV and Excel export",
+              "hi": "CSV और Excel एक्सपोर्ट"
+          },
+          "d": {
+              "en": "Take your data out in a sheet you can open anywhere.",
+              "hi": "अपना डेटा ऐसी शीट में निकालें जो कहीं भी खुल सके।"
+          }
+      },
+      {
+          "id": "u6",
+          "lane": "planned",
+          "icon": "moon",
+          "area": "Look",
+          "when": {
+              "en": "14 May 2027 · v1.4.0",
+              "hi": "14 मई 2027 · v1.4.0"
+          },
+          "t": {
+              "en": "Dark mode",
+              "hi": "डार्क मोड"
+          },
+          "d": {
+              "en": "A dark theme that is easy on the eyes at night.",
+              "hi": "रात में आँखों को आराम देने वाली डार्क थीम।"
+          }
+      },
+      {
+          "id": "u7",
+          "lane": "planned",
+          "icon": "search",
+          "area": "Entries",
+          "when": {
+              "en": "15 Jun 2027 · v1.5.0",
+              "hi": "15 जून 2027 · v1.5.0"
+          },
+          "t": {
+              "en": "Bill and receipt photos",
+              "hi": "बिल और रसीद की फ़ोटो"
+          },
+          "d": {
+              "en": "Attach a photo to an entry. It stays on your phone like everything else.",
+              "hi": "एंट्री के साथ फ़ोटो जोड़ें। वह बाकी सब की तरह आपके फ़ोन में ही रहती है।"
+          }
+      },
+      {
+          "id": "u8",
+          "lane": "planned",
+          "icon": "rocket",
+          "area": "Home",
+          "when": {
+              "en": "15 Jul 2027 · v1.6.0",
+              "hi": "15 जुलाई 2027 · v1.6.0"
+          },
+          "t": {
+              "en": "Khata summary on Home",
+              "hi": "होम पर खाते का सार"
+          },
+          "d": {
+              "en": "Total you will get, total you will give, and the biggest balances at a glance.",
+              "hi": "कुल कितना मिलना है, कितना देना है, और सबसे बड़े बकाए एक नज़र में।"
+          }
+      },
+      {
+          "id": "u9",
+          "lane": "planned",
+          "icon": "cal",
+          "area": "Home",
+          "when": {
+              "en": "15 Jul 2027 · v1.6.0",
+              "hi": "15 जुलाई 2027 · v1.6.0"
+          },
+          "t": {
+              "en": "See all for the chosen range",
+              "hi": "चुनी हुई अवधि की पूरी सूची"
+          },
+          "d": {
+              "en": "From Home, open every entry in the date range you picked.",
+              "hi": "होम से, चुनी गई तारीख़ों की सारी एंट्री एक साथ खोलें।"
+          }
+      },
+      {
+          "id": "u10",
+          "lane": "planned",
+          "icon": "bulb",
+          "area": "Khata",
+          "when": {
+              "en": "13 Aug 2027 · v1.7.0",
+              "hi": "13 अगस्त 2027 · v1.7.0"
+          },
+          "t": {
+              "en": "Interest (byaj) on personal lending",
+              "hi": "निजी उधार पर ब्याज"
+          },
+          "d": {
+              "en": "Optional interest on money you lend, worked out for you.",
+              "hi": "जो पैसा आपने उधार दिया उस पर वैकल्पिक ब्याज, अपने-आप गिना हुआ।"
+          }
+      },
+      {
+          "id": "u11",
+          "lane": "exploring",
+          "icon": "check",
+          "area": "Khata",
+          "when": {
+              "en": "15 Sep 2027 · v1.8.0",
+              "hi": "15 सितंबर 2027 · v1.8.0"
+          },
+          "t": {
+              "en": "More than one khata book",
+              "hi": "एक से ज़्यादा खाता बही"
+          },
+          "d": {
+              "en": "Keep home and shop separate, each with its own people and totals.",
+              "hi": "घर और दुकान अलग रखें, हर एक के अपने लोग और टोटल।"
+          }
+      },
+      {
+          "id": "u12",
+          "lane": "exploring",
+          "icon": "mail",
+          "area": "Khata",
+          "when": {
+              "en": "15 Oct 2027 · v1.9.0",
+              "hi": "15 अक्टूबर 2027 · v1.9.0"
+          },
+          "t": {
+              "en": "UPI payment request",
+              "hi": "UPI से पैसे माँगना"
+          },
+          "d": {
+              "en": "Send a pay link with the reminder, if it can be done without uploading your data.",
+              "hi": "याद दिलाने के साथ पे लिंक भेजना, अगर आपका डेटा अपलोड किए बिना हो सके।"
+          }
+      },
+      {
+          "id": "u13",
+          "lane": "exploring",
+          "icon": "desk",
+          "area": "Sync",
+          "when": {
+              "en": "15 Nov 2027 · v1.10.0",
+              "hi": "15 नवंबर 2027 · v1.10.0"
+          },
+          "t": {
+              "en": "Desktop preview with Wi-Fi sync",
+              "hi": "डेस्कटॉप प्रीव्यू और Wi-Fi सिंक"
+          },
+          "d": {
+              "en": "An opt-in preview: your phone and a desktop app sync over your own Wi-Fi, not through a cloud. Local-first stays the default.",
+              "hi": "अपनी मर्ज़ी से चालू होने वाला प्रीव्यू: आपका फ़ोन और डेस्कटॉप ऐप आपके अपने Wi-Fi पर सिंक होंगे, किसी क्लाउड से नहीं। डेटा फ़ोन में रखना ही डिफ़ॉल्ट रहेगा।"
+          }
+      },
+      {
+          "id": "u14",
+          "lane": "exploring",
+          "icon": "check",
+          "area": "Scope",
+          "when": {
+              "en": "15 Dec 2027 · v1.11.0",
+              "hi": "15 दिसंबर 2027 · v1.11.0"
+          },
+          "t": {
+              "en": "Polish and a look at 2028",
+              "hi": "सुधार और 2028 की तैयारी"
+          },
+          "d": {
+              "en": "A month for speed, small fixes, translation checks and planning the next year.",
+              "hi": "रफ़्तार, छोटे फ़िक्स, अनुवाद की जाँच और अगले साल की योजना का महीना।"
+          }
+      },
+      {
+          "id": "u15",
+          "lane": "later",
+          "icon": "shield",
+          "area": "Scope",
+          "t": {
+              "en": "Not planned: GST billing, inventory, staff",
+              "hi": "योजना में नहीं: GST बिलिंग, स्टॉक, स्टाफ़"
+          },
+          "d": {
+              "en": "Hisaab Kitaab stays a simple, private khata. Apps like Vyapar already do billing well.",
+              "hi": "हिसाब किताब एक सरल, निजी खाता ही रहेगा। बिलिंग के लिए Vyapar जैसे ऐप पहले से अच्छे हैं।"
+          }
+      }
   ]
 };

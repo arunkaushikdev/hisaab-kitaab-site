@@ -650,6 +650,9 @@ footer:not(.site-foot) { border-top: 1px solid var(--line); padding: 34px 0 44px
 .iss-up-ico { width: 42px; height: 42px; border-radius: 14px; display: grid; place-items: center; background: var(--gsoft); color: var(--green); flex: none; }
 .iss-lane.planned .iss-up-ico { background: #fdf0d8; color: #b9740b; }
 .iss-lane.exploring .iss-up-ico { background: #e3edfc; color: #2f6fd1; }
+.iss-lane.later .iss-lane-dot { background: var(--sub); box-shadow: 0 0 0 4px var(--line); }
+.iss-lane.later .iss-up-ico { background: var(--line); color: var(--sub); }
+.iss-when { display: inline-block; margin: 2px 0 4px 8px; font-size: 12px; font-weight: 800; color: var(--sub); }
 :root[data-theme="dark"] .iss-lane.planned .iss-up-ico { background: #3a2c12; color: #f2b45a; }
 :root[data-theme="dark"] .iss-lane.exploring .iss-up-ico { background: #162a47; color: #7aa9f0; }
 .iss-up h3 { font-size: 17.5px; letter-spacing: -0.02em; line-height: 1.25; margin: 4px 0 4px; }
