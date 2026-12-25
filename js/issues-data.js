@@ -2,10 +2,30 @@
    Every text has en + hi. No dates are promised for upcoming items. */
 window.HK_ISSUES = {
   version: '1.0.1',
-  updated: '3 Dec 2026',
+  updated: '25 Dec 2026',
 
   /* Fixed and improved. tag: fixed | improved | hardened */
   releases: [
+    {
+      v: '1.0.9',
+      next: true,
+      status: { en: 'Release 2 · planned', hi: 'रिलीज़ 2 · तय' },
+      date: { en: 'Next monthly update', hi: 'अगला मासिक अपडेट' },
+      note: {
+        en: 'From now on we ship one update a month. Each update carries only features that are finished and tested on a real phone, and anything not ready moves to the next one. Release 2 is version 1.0.9.',
+        hi: 'अब से हम हर महीने एक अपडेट लाएँगे। हर अपडेट में सिर्फ़ वही फ़ीचर होंगे जो पूरे हो चुके हैं और असली फ़ोन पर परखे गए हैं। जो तैयार नहीं, वह अगले अपडेट में जाएगा। रिलीज़ 2 यानी वर्ज़न 1.0.9।'
+      },
+      items: [
+        { id: 'p1', tag: 'fixed', area: 'Bills',
+          t: { en: 'Pending total counted bills you cannot pay yet', hi: 'पेंडिंग टोटल में वे बिल भी जुड़ते थे जो अभी चुका नहीं सकते' },
+          before: { en: 'After you paid a monthly bill, next month\'s copy (locked until its reminder day) was added to Pending and to the pending count. A month with everything paid still showed a large amount.', hi: 'मासिक बिल चुकाने के बाद अगले महीने की कॉपी (रिमाइंडर के दिन तक लॉक) पेंडिंग और पेंडिंग गिनती में जुड़ जाती थी। सब कुछ चुकाने के बाद भी बड़ी रकम दिखती थी।' },
+          now: { en: 'Pending and the count include only bills you can pay now. Locked next-cycle bills sit in their own Next cycle section, with a Coming next line on the summary. When nothing is due it says All paid.', hi: 'पेंडिंग और गिनती में सिर्फ़ वे बिल हैं जो आप अभी चुका सकते हैं। लॉक अगले चक्र के बिल अपने अलग हिस्से में रहते हैं और समरी पर आगे आने वाला की पंक्ति दिखती है। कुछ बाकी न हो तो "सब चुकता" दिखता है।' } },
+        { id: 'p2', tag: 'improved', area: 'Backup',
+          t: { en: 'Google Drive backup for Premium', hi: 'Premium के लिए Google Drive बैकअप' },
+          before: { en: 'A backup meant a file you had to save and share yourself.', hi: 'बैकअप का मतलब था एक फ़ाइल, जिसे आपको खुद सेव और शेयर करना पड़ता था।' },
+          now: { en: 'Premium can connect a Google account, back up automatically once a day, restore on a new phone, add an optional passphrase and delete the copies from Drive. Only this app can see them.', hi: 'Premium में Google अकाउंट जोड़ें, दिन में एक बार अपने-आप बैकअप लें, नए फ़ोन पर रिस्टोर करें, चाहें तो पासफ़्रेज़ लगाएँ और Drive से कॉपी हटा दें। उन्हें सिर्फ़ यही ऐप देख सकता है।' } }
+      ]
+    },
     {
       v: '1.0.8',
       next: true,
@@ -303,6 +323,9 @@ window.HK_ISSUES = {
 
   /* Roadmap. lane: next | planned | exploring. No dates promised. */
   upcoming: [
+    { id: 'u14', lane: 'next', icon: 'clock', area: 'Backup',
+      t: { en: '30-day free trial of Drive backup', hi: 'Drive बैकअप का 30 दिन का मुफ़्त ट्रायल' },
+      d: { en: 'Try it free for 30 days, only if you choose to. Your Drive copies stay if you stop, and you can restore or delete them any time.', hi: 'चाहें तो 30 दिन मुफ़्त आज़माएँ। रोकने पर Drive की कॉपी बनी रहती हैं, और आप उन्हें कभी भी रिस्टोर या डिलीट कर सकते हैं।' } },
     { id: 'u1', lane: 'next', icon: 'cal', area: 'Khata',
       t: { en: 'Due dates on entries', hi: 'एंट्री पर लौटाने की तारीख़' },
       d: { en: 'Set a date for when an udhaar should come back, and see who is due this week.', hi: 'तय करें कि उधार कब लौटना है, और देखें इस हफ़्ते किसका बकाया है।' } },
